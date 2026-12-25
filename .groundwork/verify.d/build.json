@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "build": {
+      "command": "npm run build",
+      "expect": "TypeScript checks the application and Vite creates the production bundle.",
+      "required": true,
+      "covers": ["application-build"]
+    }
+  },
+  "behaviours": {
+    "application-build": {
+      "description": "Build the Creoland browser application.",
+      "paths": ["src/**", "package.json", "package-lock.json", "vite.config.ts", "tsconfig.json", "index.html"],
+      "entry": "npm run build",
+      "guide": ".groundwork/guides/architecture.md"
+    }
+  }
+}

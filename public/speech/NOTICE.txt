@@ -1,0 +1,13 @@
+Creoland — synthetic Morisyen speech (mfe)
+
+Generated with Facebook MMS-TTS Morisyen by Vineel Pratap et al., Meta AI.
+Model: https://huggingface.co/facebook/mms-tts-mfe/tree/afff5f71d99bbb3bc7f50a56d0437ceab7eea6d8
+Paper: Scaling Speech Technology to 1,000+ Languages (2023), https://arxiv.org/abs/2305.13516
+Model license: Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Creoland synthesized new phrases, adjusted levels and encoded the audio as MP3.
+The model weights are unchanged and are not included. Use this optional audio
+pack for non-commercial purposes only. Keep this credit and license link with
+the clips, identify changes, and do not imply endorsement by Meta AI.
+The speech has not been reviewed by a native speaker.

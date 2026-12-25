@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .game { position: absolute; left: 80px; top: 428px; }
+    .game .panel { display: flex; flex-direction: column; align-items: center; justify-content: space-between; width: 508px; height: 416px; padding: 48px 0 46px; font: 400 92px/0.8 var(--pixel); white-space: nowrap; }
+    .game img { width: 216px; height: 216px; }
+  </style>
+  <div id="root" data-composition-id="play" data-width="1920" data-height="1080">
+    <div id="play-cap" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/sun.png" alt="" />Play island mini-games</div></div>
+    </div>
+    <div id="play-g1" class="game clip" data-start="0" data-duration="1" data-track-index="2"><div class="lift"><div class="panel"><img class="px" src="assets/images/ravann.png" alt="" />Séga practice</div></div></div>
+    <div id="play-g2" class="game clip" data-start="1" data-duration="1" data-track-index="2"><div class="lift"><div class="panel"><img class="px" src="assets/images/anana.png" alt="" />Market run</div></div></div>
+    <div id="play-g3" class="game clip" data-start="2" data-duration="1" data-track-index="2"><div class="lift"><div class="panel"><img class="px" src="assets/images/diri.png" alt="" />Island kitchen</div></div></div>
+    <div id="play-g4" class="game clip" data-start="3" data-duration="1" data-track-index="2"><div class="lift"><div class="panel"><img class="px" src="assets/images/lamp.png" alt="" />Festival days</div></div></div>
+  </div>
+  <script>
+    // Local time: 0 is 16.0 in the film. One mini-game every two beats. The first card waits for the leaves to clear.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#play-cap", 0.25, 3.6);
+    [0.12, 1, 2, 3].forEach((t, i) => Kit.slam(tl, `#play-g${i + 1} .lift`, t, { scale: 1.15, rotation: i % 2 ? 3 : -3 }));
+    // Each icon jumps with the tap on the off beat.
+    [0.5, 1.5, 2.5, 3.5].forEach((t, i) => Kit.hop(tl, `#play-g${i + 1} img`, t, { height: 26 }));
+    window.__timelines["play"] = tl;
+  </script>
+</template>

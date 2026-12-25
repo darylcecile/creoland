@@ -1,0 +1,680 @@
+{
+  "music": {
+    "rate": 48000,
+    "frames": 1440000,
+    "seconds": 30,
+    "channels": 2,
+    "stemFrames": {
+      "drums": 1440000,
+      "bass": 1440000,
+      "chords": 1440000,
+      "lead": 1440000
+    },
+    "loudness": {
+      "integratedLufs": -16,
+      "truePeakDbtp": -1.6,
+      "rangeLu": 3.7,
+      "masterGainDb": 6.4,
+      "limiterCeilingDbfs": -2.2
+    },
+    "samplePeakDbfs": -2.2,
+    "clippedSamples": 0,
+    "dcOffset": [
+      0.0000228,
+      0.0000233
+    ],
+    "correlation": 0.954,
+    "astats": {
+      "dcOffset": 0.000023,
+      "peakDb": -2.200527,
+      "flatFactor": 0,
+      "peakCount": 17
+    },
+    "lastTenMsDbfs": -88.5,
+    "masterLagSamples": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sections": [
+    {
+      "name": "Hook",
+      "start": 0,
+      "end": 4,
+      "lufs": -22.7,
+      "rmsDbfs": -25.9,
+      "correlation": 0.831
+    },
+    {
+      "name": "Explore",
+      "start": 4,
+      "end": 8,
+      "lufs": -16.4,
+      "rmsDbfs": -18.8,
+      "correlation": 0.969
+    },
+    {
+      "name": "Chat",
+      "start": 8,
+      "end": 12,
+      "lufs": -16.3,
+      "rmsDbfs": -18.8,
+      "correlation": 0.969
+    },
+    {
+      "name": "Learn",
+      "start": 12,
+      "end": 16,
+      "lufs": -15.6,
+      "rmsDbfs": -18.1,
+      "correlation": 0.954
+    },
+    {
+      "name": "Play",
+      "start": 16,
+      "end": 20,
+      "lufs": -14.2,
+      "rmsDbfs": -16.9,
+      "correlation": 0.957
+    },
+    {
+      "name": "Travel",
+      "start": 20,
+      "end": 24,
+      "lufs": -14.3,
+      "rmsDbfs": -17,
+      "correlation": 0.955
+    },
+    {
+      "name": "Map",
+      "start": 24,
+      "end": 26,
+      "lufs": -19.3,
+      "rmsDbfs": -21.7,
+      "correlation": 0.929
+    },
+    {
+      "name": "End card",
+      "start": 26,
+      "end": 30,
+      "lufs": -16.8,
+      "rmsDbfs": -19.8,
+      "correlation": 0.949
+    }
+  ],
+  "stems": {
+    "drums": {
+      "lufs": -26.6,
+      "chorusLufs": -25.4,
+      "samplePeakDbfs": -7.08,
+      "clippedSamples": 0,
+      "dcOffset": [
+        0.0000694,
+        0.0000884
+      ],
+      "correlation": 0.96
+    },
+    "bass": {
+      "lufs": -27,
+      "chorusLufs": -25.7,
+      "samplePeakDbfs": -19.99,
+      "clippedSamples": 0,
+      "dcOffset": [
+        -0.0000279,
+        -0.0000279
+      ],
+      "correlation": 1
+    },
+    "chords": {
+      "lufs": -31.5,
+      "chorusLufs": -30.8,
+      "samplePeakDbfs": -6.49,
+      "clippedSamples": 0,
+      "dcOffset": [
+        0.00000325,
+        -0.00000963
+      ],
+      "correlation": 0.724
+    },
+    "lead": {
+      "lufs": -26,
+      "chorusLufs": -23.9,
+      "samplePeakDbfs": -13.98,
+      "clippedSamples": 0,
+      "dcOffset": [
+        -8.02e-7,
+        -0.00000358
+      ],
+      "correlation": 0.958
+    }
+  },
+  "onsets": [
+    {
+      "at": 0,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 2,
+      "drumsMs": 0.5,
+      "musicMs": 0.75
+    },
+    {
+      "at": 4,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 6,
+      "drumsMs": 0.5,
+      "musicMs": 0.25
+    },
+    {
+      "at": 8,
+      "drumsMs": 0.5,
+      "musicMs": 0.75
+    },
+    {
+      "at": 10,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 12,
+      "drumsMs": 0.25,
+      "musicMs": 0.75
+    },
+    {
+      "at": 14,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 16,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 18,
+      "drumsMs": 0.5,
+      "musicMs": 0.25
+    },
+    {
+      "at": 20,
+      "drumsMs": 0.5,
+      "musicMs": 0.25
+    },
+    {
+      "at": 22,
+      "drumsMs": 0.5,
+      "musicMs": 0.25
+    },
+    {
+      "at": 24,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 26,
+      "drumsMs": 0.5,
+      "musicMs": 0
+    },
+    {
+      "at": 28,
+      "drumsMs": 0.5,
+      "musicMs": 0.5
+    },
+    {
+      "at": 29,
+      "drumsMs": 0.25,
+      "musicMs": 0
+    }
+  ],
+  "grooveBeatsMaxDeviationMs": 1.5,
+  "sfx": {
+    "preset": "Arcade",
+    "tonetteTapHz": 520,
+    "setGainDb": 11.81,
+    "files": [
+      {
+        "file": "accept.wav",
+        "seconds": 0.281,
+        "samplePeakDbfs": -7.75,
+        "truePeakDbtp": -7.6,
+        "loudestAt": 0.08,
+        "tailDbfs": null,
+        "first": {
+          "note": "B4",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 5
+      },
+      {
+        "file": "achievement.wav",
+        "seconds": 0.841,
+        "samplePeakDbfs": -3.06,
+        "truePeakDbtp": -3,
+        "loudestAt": 0.24,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#4",
+          "cents": 0
+        },
+        "notes": 5,
+        "interval": 5
+      },
+      {
+        "file": "add.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -5.56,
+        "truePeakDbtp": -5.3,
+        "loudestAt": 0.05,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "complete.wav",
+        "seconds": 0.641,
+        "samplePeakDbfs": -6.73,
+        "truePeakDbtp": -6.6,
+        "loudestAt": 0.14,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 3
+      },
+      {
+        "file": "dialog.wav",
+        "seconds": 0.321,
+        "samplePeakDbfs": -4.73,
+        "truePeakDbtp": -4.7,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#3",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "expand.wav",
+        "seconds": 0.161,
+        "samplePeakDbfs": -7.04,
+        "truePeakDbtp": -6.9,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "like.wav",
+        "seconds": 0.201,
+        "samplePeakDbfs": -4.94,
+        "truePeakDbtp": -4.9,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "notify.wav",
+        "seconds": 0.801,
+        "samplePeakDbfs": -6.25,
+        "truePeakDbtp": -6.2,
+        "loudestAt": 0.13,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 5
+      },
+      {
+        "file": "open.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -4.27,
+        "truePeakDbtp": -4.2,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#4",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-1.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -7.43,
+        "truePeakDbtp": -7.3,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "B5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-2.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -7.82,
+        "truePeakDbtp": -7.8,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#6",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-3.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -12.59,
+        "truePeakDbtp": -12.6,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "E6",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-4.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -12.47,
+        "truePeakDbtp": -12.5,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#6",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-5.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -7.17,
+        "truePeakDbtp": -7.2,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "A6",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-6.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -7.38,
+        "truePeakDbtp": -7.4,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "B6",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "rate-7.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -12.59,
+        "truePeakDbtp": -12.6,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#7",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "receive.wav",
+        "seconds": 0.241,
+        "samplePeakDbfs": -7.48,
+        "truePeakDbtp": -7.4,
+        "loudestAt": 0.09,
+        "tailDbfs": null,
+        "first": {
+          "note": "E5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 5
+      },
+      {
+        "file": "riser-1s.wav",
+        "seconds": 1,
+        "samplePeakDbfs": -3,
+        "truePeakDbtp": -2.6,
+        "loudestAt": 0.98,
+        "tailDbfs": -14.8
+      },
+      {
+        "file": "select.wav",
+        "seconds": 0.141,
+        "samplePeakDbfs": -10.78,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "A5",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "step.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -11.59,
+        "truePeakDbtp": -11.6,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "B5",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "success.wav",
+        "seconds": 0.681,
+        "samplePeakDbfs": -3,
+        "truePeakDbtp": -3,
+        "loudestAt": 0.18,
+        "tailDbfs": null,
+        "first": {
+          "note": "A4",
+          "cents": 0
+        },
+        "notes": 3,
+        "interval": 7
+      },
+      {
+        "file": "swipe.wav",
+        "seconds": 0.141,
+        "samplePeakDbfs": -10.84,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.05,
+        "tailDbfs": null,
+        "first": {
+          "note": "E4",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "tap.wav",
+        "seconds": 0.161,
+        "samplePeakDbfs": -4.67,
+        "truePeakDbtp": -4.7,
+        "loudestAt": 0.04,
+        "tailDbfs": null,
+        "first": {
+          "note": "A4",
+          "cents": 0
+        },
+        "notes": 2,
+        "interval": 12
+      },
+      {
+        "file": "type-1.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -10.85,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "A3",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "type-2.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -10.81,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.02,
+        "tailDbfs": null,
+        "first": {
+          "note": "B3",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "type-3.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -10.81,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "F#3",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "type-4.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -10.82,
+        "truePeakDbtp": -10.8,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "C#4",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "type-5.wav",
+        "seconds": 0.081,
+        "samplePeakDbfs": -10.88,
+        "truePeakDbtp": -10.9,
+        "loudestAt": 0.01,
+        "tailDbfs": null,
+        "first": {
+          "note": "E3",
+          "cents": 0
+        },
+        "notes": 1,
+        "interval": 5
+      },
+      {
+        "file": "whoosh.wav",
+        "seconds": 0.42,
+        "samplePeakDbfs": -3,
+        "truePeakDbtp": -2.9,
+        "loudestAt": 0.26,
+        "tailDbfs": null
+      }
+    ]
+  },
+  "voice": [
+    {
+      "file": "bonzour.wav",
+      "source": "public/speech/f03e77dffee7cc9e.mp3",
+      "text": "bonzour",
+      "gain": 0,
+      "seconds": 0.607,
+      "integrated": -16,
+      "range": 0,
+      "truePeak": -5.6
+    },
+    {
+      "file": "kaye-la.wav",
+      "source": "public/speech/70c333033c3c3172.mp3",
+      "text": "kaye-la",
+      "gain": -2,
+      "seconds": 0.466,
+      "integrated": -16,
+      "range": 0,
+      "truePeak": -7.6
+    },
+    {
+      "file": "mersi.wav",
+      "source": "public/speech/ad4201358cf5a34b.mp3",
+      "text": "mersi",
+      "gain": 2.4,
+      "seconds": 0.563,
+      "integrated": -16,
+      "range": 0,
+      "truePeak": -3
+    },
+    {
+      "file": "bonzour-zot-tou.wav",
+      "source": "public/speech/23ca1176aaf95ac0.mp3",
+      "text": "bonzour zot tou",
+      "gain": 1.4,
+      "seconds": 0.931,
+      "integrated": -16,
+      "range": 0,
+      "truePeak": -4.2
+    }
+  ]
+}

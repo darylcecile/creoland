@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "heritage-assets": {
+      "command": "node tools/heritage/check.mjs",
+      "expect": "The 256×192 heritage sheet contains 12 nonempty 64×64 cells. Each sprite reaches row 58 or lower in its cell. The sampled Mauritian flag stripes run red, blue, yellow and green from top to bottom.",
+      "paths": ["tools/heritage/check.mjs", "public/heritage/island.png"]
+    },
+    "art-assets": {
+      "command": "node tools/art/check.mjs",
+      "expect": "Terrain and object sheets exist for each biome and season. Their manifest frames fit the declared sheet bounds and grid. Autotile references, character row counts and minimum sprite counts are valid.",
+      "covers": ["art-assets"]
+    }
+  },
+  "behaviours": {
+    "art-assets": {
+      "description": "Runtime pixel-art sheets and manifest for the world renderer.",
+      "paths": ["tools/art/**", "public/assets/**"],
+      "entry": "node tools/art/check.mjs",
+      "guide": ".groundwork/guides/art-direction.md"
+    }
+  }
+}

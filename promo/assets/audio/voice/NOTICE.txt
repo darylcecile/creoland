@@ -1,0 +1,16 @@
+Creoland promo — voice clips (bonzour.wav, kaye-la.wav, mersi.wav, bonzour-zot-tou.wav)
+
+Source: Creoland's synthetic Morisyen speech pack (public/speech/, see public/speech/NOTICE.txt).
+Generated with Facebook MMS-TTS Morisyen by Vineel Pratap et al., Meta AI.
+Model: https://huggingface.co/facebook/mms-tts-mfe/tree/afff5f71d99bbb3bc7f50a56d0437ceab7eea6d8
+Paper: Scaling Speech Technology to 1,000+ Languages (2023), https://arxiv.org/abs/2305.13516
+Model license: Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Changes made for the promo (promo/audio/build.mjs): resampled from 16 kHz mono MP3 to
+48 kHz stereo 24-bit WAV, leading and trailing silence trimmed (10 ms kept before the
+speech, 50 ms after, with short fades), and loudness-normalised to -16 LUFS. For kaye-la.wav,
+the trim also removes the faint synthesis noise and the pause before the word.
+
+Use for non-commercial purposes only. Keep this credit and license link with the clips
+and do not imply endorsement by Meta AI. The speech has not been reviewed by a native speaker.

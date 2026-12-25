@@ -1,0 +1,10 @@
+# Journal activities
+
+- [UNESCO, Traditional Mauritian Sega](https://ich.unesco.org/en/RL/traditional-mauritian-sega-01003): instruments, Creole improvisation and learning by imitation. The sound effects and sequences are original memory exercises. They do not reproduce a traditional performance or test timing.
+- [Mauritius Tourism Promotion Authority, Festivals in Mauritius](https://mauritiusnow.com/blog/things-to-do/festivals-in-mauritius): lights and sweets for Divali, Chinese New Year envelopes and lion dances, 12 March flags and Christmas gifts. Display layouts are fictional language puzzles.
+- [Mauritius Tourism Promotion Authority, Mauritian food](https://mauritiusnow.com/things-to-do/mauritian-food): bol renversé uses a fried egg, vegetables, meat or seafood and rice. Layer orders model individual requests. Market prices are fictional. No money comes out of the player's wallet.
+- Akademi Kreol Morisien, [Gramer Kreol Morisien](https://education.govmu.org/Documents/educationsector/Documents/GRAMER%20KREOL%20MORISIEN%202211.pdf) and [Lortograf Kreol Morisien](https://education.govmu.org/Documents/educationsector/Documents/Lortograf%20Kreol%20Morisien.pdf): language references, including quantity words. The prompts and English glosses are original teaching material. A fluent local speaker should review them before publication.
+
+`Activities` takes the profile seed, district index (0–6), completed game count and reward callback. The journal must keep the component mounted across rewards. The player can leave an unfinished round without spending anything. Reopening it with the same inputs gives the same puzzle. New rounds use the latest count.
+
+`speech.ts` exports `activitySpeech` for the [optional synthetic speech pack](../../tools/speech/README.md). The market joins phrases such as “Donn mwa trwa mang”, “ek de banann” and “silvouple.” Other games use full sentences. Listen appears when every required clip is indexed. Leaving the prompt or pressing Listen again cancels the previous sequence.

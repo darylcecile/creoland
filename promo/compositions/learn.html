@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+  </style>
+  <div id="root" data-composition-id="learn" data-width="1920" data-height="1080">
+    <div id="learn-cap1" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/sound.png" alt="" />Tap a word to hear it</div></div>
+    </div>
+    <div id="learn-cap2" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/journal.png" alt="" />Type your answers</div></div>
+    </div>
+    <div id="learn-reply" class="reply" style="left: 504px; top: 499px">
+      <div class="lift correct"><div class="panel row"><img class="px" src="assets/images/tick.png" alt="" />Correct!</div></div>
+    </div>
+  </div>
+  <script>
+    // Local time: 0 is 12.0 in the film. The word is tapped at 13.0, "Mersi" is typed from 14.17 and is correct at 15.0.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#learn-cap1", 0.25, 1.86);
+    Kit.caption(tl, "#learn-cap2", 2, 3.86);
+    Kit.pop(tl, "#learn-reply .lift", 3, { scale: 0.7, rotation: 6 });
+    window.__timelines["learn"] = tl;
+  </script>
+</template>

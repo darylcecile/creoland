@@ -1,0 +1,10 @@
+.variants .variant-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.variants small { display: block; font-size: 16px; line-height: 1.35 }
+.variants .variant-line small { font-weight: 600; color: var(--teal) }

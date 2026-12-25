@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "game": {
+      "command": "bun .groundwork/scripts/game.ts",
+      "kind": "workflow",
+      "expect": "Complete the island quests, use services, resume a profile and advance a sample of adventures with consistent language content and skill progress.",
+      "paths": [".groundwork/scripts/game.ts"],
+      "covers": ["island-progress"],
+      "artifacts": ["game.json"]
+    },
+    "sound": {
+      "command": "bun .groundwork/scripts/sound.ts",
+      "kind": "constraint",
+      "expect": "Accept phonetic spelling variants while preserving differences in person, tense and negation.",
+      "paths": [".groundwork/scripts/sound.ts"],
+      "covers": ["typed-replies"]
+    }
+  },
+  "behaviours": {
+    "island-progress": {
+      "description": "Earn district access, complete quests and resume adventures and study progress.",
+      "entry": "createGame(profile), then dispatch actions and inspect getSnapshot()",
+      "paths": ["src/game/**", "src/campaign/**", "src/language/**", "src/world/layout.ts", "src/ui/ResidentChat.tsx"],
+      "guide": ".groundwork/guides/game.md"
+    },
+    "typed-replies": {
+      "description": "Grade complete typed replies with spelling tolerance.",
+      "entry": "matchesReply(input, answers)",
+      "paths": ["src/language/**"],
+      "guide": ".groundwork/guides/game.md"
+    }
+  }
+}

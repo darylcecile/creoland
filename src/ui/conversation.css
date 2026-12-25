@@ -1,0 +1,44 @@
+@media (height > 500px) {
+  .conversation .sheet:has(.exchange > :is(.success, .retry, .turn-completion)) {
+    max-height: min(100%, 78dvh);
+  }
+}
+.conversation .exchange {
+  background: var(--paper);
+  line-height: 1.45;
+  gap: 12px;
+}
+.exchange .success {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  gap: 12px;
+}
+.exchange .story-turn, .exchange > .bilingual, .exchange .script-line, .exchange .player-line {
+  font: 600 19px/1.45 var(--reading);
+}
+.exchange > .bilingual, .exchange .script-line { color: var(--teal) }
+.exchange .success .story-speaker, .exchange .script-line strong { color: var(--ink) }
+.exchange .player-line strong { color: var(--teal) }
+.exchange .success > .player-line { position: relative; padding-inline-end: 22px }
+.exchange .success > .player-line > [aria-label="Correct"] {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+}
+.exchange .turn-context { font: italic 400 16px/1.4 var(--reading); color: #535665 }
+.exchange .turn-task { font-size: 17px; text-wrap: pretty }
+.exchange .script-line details { min-width: 0 }
+.exchange .turn-help { display: flex; flex-wrap: wrap; gap: 0 24px }
+.exchange .turn-help details[open] { flex-basis: 100% }
+.exchange summary { min-height: 44px; font-size: 16px }
+.exchange .turn-note, .exchange .turn-help, .exchange .turn-practice { font-size: 17px }
+.exchange .turn-practice > .krl-practice { margin-block: 6px }
+.exchange .turn-practice .krl-prompt { display: none }
+.exchange .turn-completion {
+  padding-top: 10px;
+  border-top: 1px solid #d3ae78;
+  font: 600 17px/1.4 var(--reading);
+  color: var(--teal);
+}
+.turn-completion strong { display: block }

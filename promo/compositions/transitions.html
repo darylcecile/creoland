@@ -1,0 +1,120 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #root > div { position: absolute; inset: 0; }
+
+    #tr-flash { background: var(--paper); }
+
+    /* Iris: a hole ringed in cream inside solid ink. Tween --r. */
+    .iris { position: absolute; inset: 0; --r: 1400px; background: radial-gradient(circle at var(--x) var(--y), transparent var(--r), var(--paper) var(--r), var(--paper) calc(var(--r) + 16px), var(--ink) calc(var(--r) + 16px)); }
+    /* It closes on Lina at the end of the walk, and opens from her portrait in the dialog. */
+    #tr-close { --x: 843px; --y: 540px; }
+    #tr-open { --x: 276px; --y: 323px; }
+
+    #tr-pixels i { position: absolute; width: 120px; height: 120px; }
+
+    #tr-foliage { position: absolute; top: 0; left: 0; width: 2560px; height: 1080px; }
+    #tr-foliage .fill { position: absolute; inset: 0 250px 0 60px; background: #1f6b3a; }
+    #tr-foliage img { position: absolute; width: 384px; height: 384px; }
+
+    #tr-flag i { position: absolute; left: 0; width: 1920px; height: 270px; }
+
+    #tr-rings i { position: absolute; left: -240px; top: -660px; width: 2400px; height: 2400px; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="transitions" data-width="1920" data-height="1080">
+    <!-- 4.0 Hook → Explore: the key art flies past and the drop flashes. -->
+    <div id="tr-flash" class="clip" data-start="3.9" data-duration="0.35" data-track-index="1"></div>
+
+    <!-- 8.0 Explore → Chat: iris on Lina. -->
+    <div id="tr-iris" class="clip" data-start="7.7" data-duration="0.65" data-track-index="1">
+      <div id="tr-close" class="iris"></div>
+      <div id="tr-open" class="iris"></div>
+    </div>
+
+    <!-- 12.0 Chat → Learn: pixel dissolve. -->
+    <div id="tr-pixels" class="clip" data-start="11.7" data-duration="0.6" data-track-index="1"></div>
+
+    <!-- 16.0 Learn → Play: leaves rush across into the chorus. -->
+    <div id="tr-leaf" class="clip" data-start="15.7" data-duration="0.65" data-track-index="1">
+      <div id="tr-foliage"><div class="fill"></div></div>
+    </div>
+
+    <!-- 20.0 Play → Travel: the Mauritius flag sweeps across. -->
+    <div id="tr-flag" class="clip" data-start="19.7" data-duration="0.6" data-track-index="1">
+      <i style="top: 0; background: var(--flag-red)"></i>
+      <i style="top: 270px; background: var(--flag-blue)"></i>
+      <i style="top: 540px; background: var(--flag-yellow)"></i>
+      <i style="top: 810px; background: var(--flag-green)"></i>
+    </div>
+
+    <!-- 26.0 Map → End card: rings burst out and leave the end card's sea colour. -->
+    <div id="tr-rings" class="clip" data-start="25.8" data-duration="0.2" data-track-index="1">
+      <i style="background: var(--coral)"></i>
+      <i style="background: var(--gold)"></i>
+      <i style="background: var(--paper)"></i>
+      <i style="background: var(--sea)"></i>
+    </div>
+  </div>
+  <script>
+    // Film time: this scene spans the whole film, so its local time equals film time.
+    const tl = gsap.timeline({ paused: true });
+    const frame = (t) => Math.round(t * 30) / 30;
+
+    // 4.0 flash.
+    tl.fromTo("#tr-flash", { opacity: 0 }, { opacity: 0.9, duration: 0.1, ease: "power2.in" }, 3.9);
+    tl.to("#tr-flash", { opacity: 0, duration: 0.22, ease: "power2.out" }, 4);
+
+    // 8.0 iris: it closes on the beat. The second iris takes over while the frame is solid ink.
+    tl.set("#tr-open", { opacity: 0 }, 0);
+    tl.fromTo("#tr-close", { "--r": "1300px" }, { "--r": "130px", duration: 0.2, ease: "power2.out" }, 7.7);
+    tl.to("#tr-close", { "--r": "-20px", duration: 0.08, ease: "power2.in" }, 7.9);
+    tl.set("#tr-close", { opacity: 0 }, 8);
+    tl.set("#tr-open", { opacity: 1 }, 8);
+    tl.fromTo("#tr-open", { "--r": "-16px" }, { "--r": "2000px", duration: 0.34, ease: "power1.in" }, 8);
+
+    // 12.0 pixel dissolve: blocks sweep corner to corner, cover on the beat, then clear in the same direction.
+    const random = Kit.rng(12);
+    const shades = ["#0f5a5e", "#146766", "#1b7672"];
+    const pixels = document.getElementById("tr-pixels");
+    for (let i = 0; i < 16 * 9; i++) {
+      const column = i % 16;
+      const row = Math.floor(i / 16);
+      const block = document.createElement("i");
+      block.style.left = `${column * 120}px`;
+      block.style.top = `${row * 120}px`;
+      block.style.background = shades[Math.floor(random() * shades.length)];
+      pixels.appendChild(block);
+      const delay = ((column + row) / 23) * 0.15 + random() * 0.09;
+      tl.fromTo(block, { opacity: 0 }, { opacity: 1, duration: 0.001 }, frame(11.73 + delay));
+      tl.to(block, { opacity: 0, duration: 0.001 }, frame(12.03 + delay));
+    }
+
+    // 16.0 leaves: a thick layer of the HUD leaf, flipped and shaded so it never reads as a pattern.
+    const foliage = document.getElementById("tr-foliage");
+    const leafRandom = Kit.rng(16);
+    for (let i = 0; i < 10 * 5; i++) {
+      const leaf = document.createElement("img");
+      leaf.className = "px";
+      leaf.src = "assets/images/leaf.png";
+      leaf.style.left = `${(i % 10) * 262 - 190 + Math.round(leafRandom() * 80)}px`;
+      leaf.style.top = `${Math.floor(i / 10) * 232 - 130 + Math.round(leafRandom() * 70)}px`;
+      leaf.style.transform = `scale(${leafRandom() < 0.5 ? -1 : 1}, ${leafRandom() < 0.5 ? -1 : 1})`;
+      leaf.style.filter = `brightness(${0.72 + Math.floor(leafRandom() * 4) * 0.12})`;
+      foliage.appendChild(leaf);
+    }
+    tl.fromTo("#tr-foliage", { x: 2120 }, { x: -120, duration: 0.22, ease: "power2.out" }, 15.73);
+    tl.to("#tr-foliage", { x: -2620, duration: 0.29, ease: "power1.in" }, 15.95);
+
+    // 20.0 flag: stripes sweep in one after the other, cover on the beat and leave the same way.
+    document.querySelectorAll("#tr-flag i").forEach((stripe, i) => {
+      tl.fromTo(stripe, { x: -1940 }, { x: 0, duration: 0.16, ease: "power3.out" }, 19.72 + i * 0.035);
+      tl.to(stripe, { x: 1940, duration: 0.16, ease: "power3.in" }, 20.01 + i * 0.035);
+    });
+
+    // 26.0 rings.
+    document.querySelectorAll("#tr-rings i").forEach((ring, i) =>
+      tl.fromTo(ring, { scale: 0 }, { scale: 1, duration: 0.12, ease: "power1.in" }, 25.8 + i * 0.025));
+
+    window.__timelines["transitions"] = tl;
+  </script>
+</template>

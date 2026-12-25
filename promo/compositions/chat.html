@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+  </style>
+  <div id="root" data-composition-id="chat" data-width="1920" data-height="1080">
+    <div id="chat-cap" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/talk.png" alt="" />Chat with locals in Kreol</div></div>
+    </div>
+    <div id="chat-reply" class="reply" style="left: 542px; top: 552px">
+      <div class="lift correct"><div class="panel row"><img class="px" src="assets/images/tick.png" alt="" />Correct!</div></div>
+    </div>
+  </div>
+  <script>
+    // Local time: 0 is 8.0 in the film. The reply is tapped at 9.5, and the sticker then follows the camera's push.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#chat-cap", 0.25, 3.6);
+    Kit.pop(tl, "#chat-reply .lift", 1.5, { scale: 0.7, rotation: 6 });
+    tl.to("#chat-reply", { x: -19, y: -21, duration: 2.2, ease: "none" }, 1.5);
+    Kit.out(tl, "#chat-reply .lift", 3.6);
+    window.__timelines["chat"] = tl;
+  </script>
+</template>

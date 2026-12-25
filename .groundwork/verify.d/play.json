@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "play": {
+      "command": "node .groundwork/scripts/play.mjs",
+      "kind": "ui",
+      "expect": "Listen to individual Kreol words without submitting answers. Choose a greeting by keyboard and on mobile, inspect the map and bag, walk and resume the saved objective. On mobile, play a complete phrase, replay a fake microphone recording, complete Séga and resume the counts and Study score.",
+      "paths": [".groundwork/scripts/play.mjs"],
+      "covers": ["browser-play"],
+      "artifacts": [
+        "mobile.json", "desktop.json",
+        "mobile-dialogue-words.png", "mobile-study-words.png", "mobile-variants.png", "mobile-translation.png", "mobile-personal.png",
+        "mobile-opening-name.png", "mobile-mersi-feedback.png", "desktop-opening-name.png", "desktop-mersi-feedback.png",
+        "mobile-world.png", "mobile-dialogue.png", "mobile-feedback.png", "mobile-map.png", "mobile-bag.png", "mobile-walk.png", "mobile-resume.png",
+        "desktop-world.png", "desktop-dialogue.png", "desktop-feedback.png", "desktop-map.png", "desktop-bag.png", "desktop-walk.png", "desktop-resume.png",
+        "mobile-retry.png", "mobile-chat.png", "mobile-journal.png", "mobile-topics.png", "mobile-recording.png", "mobile-comparison.png", "mobile-sega.png", "mobile-study-resume.png"
+      ]
+    },
+    "clock": {
+      "command": "bun .groundwork/scripts/clock.ts",
+      "kind": "constraint",
+      "expect": "The UI sampler credits foreground movement, caps idle time at 15 seconds after input and excludes blurred and hidden intervals until new input.",
+      "paths": [".groundwork/scripts/clock.ts"],
+      "covers": ["activity-sampling"],
+      "artifacts": ["clock.json"]
+    }
+  },
+  "behaviours": {
+    "activity-sampling": {
+      "description": "Count recent foreground play and stop on inactivity, blur or page hiding.",
+      "entry": "useActivity(store) in src/ui/activity.ts",
+      "paths": ["src/ui/activity.ts", "src/App.tsx"],
+      "guide": ".groundwork/guides/play.md#active-time"
+    },
+    "browser-play": {
+      "description": "Use the mobile and desktop game controls and resume the first lesson and mobile practice results.",
+      "entry": "Open the production build on a fresh browser profile at Coconut Cove.",
+      "paths": ["src/**", "public/**", "index.html"],
+      "guide": ".groundwork/guides/play.md"
+    }
+  }
+}

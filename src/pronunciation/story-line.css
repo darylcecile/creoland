@@ -1,0 +1,42 @@
+.story-line {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.story-direction {
+  font: italic 400 .92em/1.4 var(--reading);
+  color: #535665;
+  text-wrap: pretty;
+}
+.story-turn {
+  color: var(--teal);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.story-turn + .story-turn { margin-top: 4px }
+.story-speaker {
+  color: var(--ink);
+  font-weight: 750;
+}
+.story-turn .bilingual.bilingual-inline {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+.story-turn .bilingual-inline > :first-child {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.story-turn .bilingual-inline [lang] { white-space: normal }
+/* Keep the language switch with the last word. */
+.story-turn .bilingual-phrase [lang]::after { content: '\2060' }
+.story-turn .bilingual-inline .bilingual-switch { display: inline }
+.story-turn .bilingual-inline .bilingual-controls {
+  flex: none;
+  margin-inline-start: 0;
+}

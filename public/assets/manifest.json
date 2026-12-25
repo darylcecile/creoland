@@ -1,0 +1,3993 @@
+{
+ "version": 1,
+ "tileSize": 16,
+ "rendering": {
+  "integerScale": true,
+  "smoothing": false
+ },
+ "seasons": [
+  "summer",
+  "transition",
+  "winter",
+  "cyclone"
+ ],
+ "biomes": [
+  "coast",
+  "farm",
+  "river",
+  "forest",
+  "hills",
+  "market",
+  "harbour"
+ ],
+ "sheets": {
+  "terrain": {
+   "path": "/assets/sheets/terrain/{biome}-{season}.png",
+   "width": 256,
+   "height": 256
+  },
+  "objects": {
+   "path": "/assets/sheets/objects/{biome}-{season}.png",
+   "width": 256,
+   "height": 624
+  },
+  "characters": {
+   "path": "/assets/sheets/characters.png",
+   "width": 192,
+   "height": 2712
+  },
+  "items": {
+   "path": "/assets/sheets/items.png"
+  }
+ },
+ "tiles": {
+  "grass": {
+   "frames": [
+    [
+     0,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "grass_alt": {
+   "frames": [
+    [
+     16,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "grass_flowers_red": {
+   "frames": [
+    [
+     32,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "grass_flowers_white": {
+   "frames": [
+    [
+     48,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "tall_grass": {
+   "frames": [
+    [
+     64,
+     0
+    ],
+    [
+     80,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground",
+   "fps": 2,
+   "note": "encounter/forage grass"
+  },
+  "sand": {
+   "frames": [
+    [
+     96,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "sand_shells": {
+   "frames": [
+    [
+     112,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "dirt": {
+   "frames": [
+    [
+     128,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "dirt_pebbles": {
+   "frames": [
+    [
+     144,
+     0
+    ]
+   ],
+   "walkable": true,
+   "group": "ground"
+  },
+  "lagoon": {
+   "frames": [
+    [
+     160,
+     0
+    ],
+    [
+     176,
+     0
+    ],
+    [
+     192,
+     0
+    ],
+    [
+     208,
+     0
+    ]
+   ],
+   "walkable": false,
+   "group": "water",
+   "fps": 3
+  },
+  "ocean": {
+   "frames": [
+    [
+     224,
+     0
+    ],
+    [
+     240,
+     0
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "walkable": false,
+   "group": "water",
+   "fps": 3
+  },
+  "reef": {
+   "frames": [
+    [
+     32,
+     16
+    ],
+    [
+     48,
+     16
+    ],
+    [
+     64,
+     16
+    ],
+    [
+     80,
+     16
+    ]
+   ],
+   "walkable": false,
+   "group": "water",
+   "fps": 3
+  },
+  "sugar_cane": {
+   "frames": [
+    [
+     96,
+     16
+    ],
+    [
+     112,
+     16
+    ]
+   ],
+   "walkable": false,
+   "group": "crop",
+   "fps": 2
+  },
+  "tea_rows": {
+   "frames": [
+    [
+     128,
+     16
+    ]
+   ],
+   "walkable": false,
+   "group": "crop"
+  },
+  "cobble": {
+   "frames": [
+    [
+     144,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "road"
+  },
+  "asphalt": {
+   "frames": [
+    [
+     160,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "road"
+  },
+  "asphalt_line": {
+   "frames": [
+    [
+     176,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "road"
+  },
+  "planks_h": {
+   "frames": [
+    [
+     192,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "deck",
+   "note": "jetty/bridge east-west"
+  },
+  "planks_v": {
+   "frames": [
+    [
+     208,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "deck",
+   "note": "jetty/bridge north-south"
+  },
+  "floor_wood": {
+   "frames": [
+    [
+     224,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "interior"
+  },
+  "floor_tile": {
+   "frames": [
+    [
+     240,
+     16
+    ]
+   ],
+   "walkable": true,
+   "group": "interior"
+  },
+  "mud": {
+   "frames": [
+    [
+     0,
+     32
+    ]
+   ],
+   "walkable": true,
+   "group": "ground",
+   "note": "mangrove margin"
+  },
+  "basalt_wall": {
+   "frames": [
+    [
+     16,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "wall",
+   "note": "dry-stone basalt field wall"
+  },
+  "cliff_top_l": {
+   "frames": [
+    [
+     32,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_face_l": {
+   "frames": [
+    [
+     48,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_base_l": {
+   "frames": [
+    [
+     64,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_top_m": {
+   "frames": [
+    [
+     80,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_face_m": {
+   "frames": [
+    [
+     96,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_base_m": {
+   "frames": [
+    [
+     112,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_top_r": {
+   "frames": [
+    [
+     128,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_face_r": {
+   "frames": [
+    [
+     144,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_base_r": {
+   "frames": [
+    [
+     160,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_side_w": {
+   "frames": [
+    [
+     176,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_side_e": {
+   "frames": [
+    [
+     192,
+     32
+    ]
+   ],
+   "walkable": false,
+   "group": "cliff"
+  },
+  "cliff_stairs": {
+   "frames": [
+    [
+     208,
+     32
+    ]
+   ],
+   "walkable": true,
+   "group": "cliff"
+  },
+  "sand_on_grass_c": {
+   "frames": [
+    [
+     224,
+     32
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "c"
+  },
+  "sand_on_grass_n": {
+   "frames": [
+    [
+     240,
+     32
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "n"
+  },
+  "sand_on_grass_s": {
+   "frames": [
+    [
+     0,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "s"
+  },
+  "sand_on_grass_w": {
+   "frames": [
+    [
+     16,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "w"
+  },
+  "sand_on_grass_e": {
+   "frames": [
+    [
+     32,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "e"
+  },
+  "sand_on_grass_nw": {
+   "frames": [
+    [
+     48,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "nw"
+  },
+  "sand_on_grass_ne": {
+   "frames": [
+    [
+     64,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "ne"
+  },
+  "sand_on_grass_sw": {
+   "frames": [
+    [
+     80,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "sw"
+  },
+  "sand_on_grass_se": {
+   "frames": [
+    [
+     96,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "se"
+  },
+  "sand_on_grass_inw": {
+   "frames": [
+    [
+     112,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "inw"
+  },
+  "sand_on_grass_ine": {
+   "frames": [
+    [
+     128,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "ine"
+  },
+  "sand_on_grass_isw": {
+   "frames": [
+    [
+     144,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "isw"
+  },
+  "sand_on_grass_ise": {
+   "frames": [
+    [
+     160,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "sand_on_grass",
+   "piece": "ise"
+  },
+  "dirt_on_grass_c": {
+   "frames": [
+    [
+     176,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "c"
+  },
+  "dirt_on_grass_n": {
+   "frames": [
+    [
+     192,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "n"
+  },
+  "dirt_on_grass_s": {
+   "frames": [
+    [
+     208,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "s"
+  },
+  "dirt_on_grass_w": {
+   "frames": [
+    [
+     224,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "w"
+  },
+  "dirt_on_grass_e": {
+   "frames": [
+    [
+     240,
+     48
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "e"
+  },
+  "dirt_on_grass_nw": {
+   "frames": [
+    [
+     0,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "nw"
+  },
+  "dirt_on_grass_ne": {
+   "frames": [
+    [
+     16,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "ne"
+  },
+  "dirt_on_grass_sw": {
+   "frames": [
+    [
+     32,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "sw"
+  },
+  "dirt_on_grass_se": {
+   "frames": [
+    [
+     48,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "se"
+  },
+  "dirt_on_grass_inw": {
+   "frames": [
+    [
+     64,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "inw"
+  },
+  "dirt_on_grass_ine": {
+   "frames": [
+    [
+     80,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "ine"
+  },
+  "dirt_on_grass_isw": {
+   "frames": [
+    [
+     96,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "isw"
+  },
+  "dirt_on_grass_ise": {
+   "frames": [
+    [
+     112,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "dirt_on_grass",
+   "piece": "ise"
+  },
+  "tall_on_grass_c": {
+   "frames": [
+    [
+     128,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "c"
+  },
+  "tall_on_grass_n": {
+   "frames": [
+    [
+     144,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "n"
+  },
+  "tall_on_grass_s": {
+   "frames": [
+    [
+     160,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "s"
+  },
+  "tall_on_grass_w": {
+   "frames": [
+    [
+     176,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "w"
+  },
+  "tall_on_grass_e": {
+   "frames": [
+    [
+     192,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "e"
+  },
+  "tall_on_grass_nw": {
+   "frames": [
+    [
+     208,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "nw"
+  },
+  "tall_on_grass_ne": {
+   "frames": [
+    [
+     224,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "ne"
+  },
+  "tall_on_grass_sw": {
+   "frames": [
+    [
+     240,
+     64
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "sw"
+  },
+  "tall_on_grass_se": {
+   "frames": [
+    [
+     0,
+     80
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "se"
+  },
+  "tall_on_grass_inw": {
+   "frames": [
+    [
+     16,
+     80
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "inw"
+  },
+  "tall_on_grass_ine": {
+   "frames": [
+    [
+     32,
+     80
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "ine"
+  },
+  "tall_on_grass_isw": {
+   "frames": [
+    [
+     48,
+     80
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "isw"
+  },
+  "tall_on_grass_ise": {
+   "frames": [
+    [
+     64,
+     80
+    ]
+   ],
+   "walkable": true,
+   "group": "autotile",
+   "autotile": "tall_on_grass",
+   "piece": "ise"
+  },
+  "lagoon_in_sand_c": {
+   "frames": [
+    [
+     80,
+     80
+    ],
+    [
+     96,
+     80
+    ],
+    [
+     112,
+     80
+    ],
+    [
+     128,
+     80
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "c",
+   "fps": 3
+  },
+  "lagoon_in_sand_n": {
+   "frames": [
+    [
+     144,
+     80
+    ],
+    [
+     160,
+     80
+    ],
+    [
+     176,
+     80
+    ],
+    [
+     192,
+     80
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "n",
+   "fps": 3
+  },
+  "lagoon_in_sand_s": {
+   "frames": [
+    [
+     208,
+     80
+    ],
+    [
+     224,
+     80
+    ],
+    [
+     240,
+     80
+    ],
+    [
+     0,
+     96
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "s",
+   "fps": 3
+  },
+  "lagoon_in_sand_w": {
+   "frames": [
+    [
+     16,
+     96
+    ],
+    [
+     32,
+     96
+    ],
+    [
+     48,
+     96
+    ],
+    [
+     64,
+     96
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "w",
+   "fps": 3
+  },
+  "lagoon_in_sand_e": {
+   "frames": [
+    [
+     80,
+     96
+    ],
+    [
+     96,
+     96
+    ],
+    [
+     112,
+     96
+    ],
+    [
+     128,
+     96
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "e",
+   "fps": 3
+  },
+  "lagoon_in_sand_nw": {
+   "frames": [
+    [
+     144,
+     96
+    ],
+    [
+     160,
+     96
+    ],
+    [
+     176,
+     96
+    ],
+    [
+     192,
+     96
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "nw",
+   "fps": 3
+  },
+  "lagoon_in_sand_ne": {
+   "frames": [
+    [
+     208,
+     96
+    ],
+    [
+     224,
+     96
+    ],
+    [
+     240,
+     96
+    ],
+    [
+     0,
+     112
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "ne",
+   "fps": 3
+  },
+  "lagoon_in_sand_sw": {
+   "frames": [
+    [
+     16,
+     112
+    ],
+    [
+     32,
+     112
+    ],
+    [
+     48,
+     112
+    ],
+    [
+     64,
+     112
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "sw",
+   "fps": 3
+  },
+  "lagoon_in_sand_se": {
+   "frames": [
+    [
+     80,
+     112
+    ],
+    [
+     96,
+     112
+    ],
+    [
+     112,
+     112
+    ],
+    [
+     128,
+     112
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "se",
+   "fps": 3
+  },
+  "lagoon_in_sand_inw": {
+   "frames": [
+    [
+     144,
+     112
+    ],
+    [
+     160,
+     112
+    ],
+    [
+     176,
+     112
+    ],
+    [
+     192,
+     112
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "inw",
+   "fps": 3
+  },
+  "lagoon_in_sand_ine": {
+   "frames": [
+    [
+     208,
+     112
+    ],
+    [
+     224,
+     112
+    ],
+    [
+     240,
+     112
+    ],
+    [
+     0,
+     128
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "ine",
+   "fps": 3
+  },
+  "lagoon_in_sand_isw": {
+   "frames": [
+    [
+     16,
+     128
+    ],
+    [
+     32,
+     128
+    ],
+    [
+     48,
+     128
+    ],
+    [
+     64,
+     128
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "isw",
+   "fps": 3
+  },
+  "lagoon_in_sand_ise": {
+   "frames": [
+    [
+     80,
+     128
+    ],
+    [
+     96,
+     128
+    ],
+    [
+     112,
+     128
+    ],
+    [
+     128,
+     128
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "lagoon_in_sand",
+   "piece": "ise",
+   "fps": 3
+  },
+  "ocean_in_sand_c": {
+   "frames": [
+    [
+     144,
+     128
+    ],
+    [
+     160,
+     128
+    ],
+    [
+     176,
+     128
+    ],
+    [
+     192,
+     128
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "c",
+   "fps": 3
+  },
+  "ocean_in_sand_n": {
+   "frames": [
+    [
+     208,
+     128
+    ],
+    [
+     224,
+     128
+    ],
+    [
+     240,
+     128
+    ],
+    [
+     0,
+     144
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "n",
+   "fps": 3
+  },
+  "ocean_in_sand_s": {
+   "frames": [
+    [
+     16,
+     144
+    ],
+    [
+     32,
+     144
+    ],
+    [
+     48,
+     144
+    ],
+    [
+     64,
+     144
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "s",
+   "fps": 3
+  },
+  "ocean_in_sand_w": {
+   "frames": [
+    [
+     80,
+     144
+    ],
+    [
+     96,
+     144
+    ],
+    [
+     112,
+     144
+    ],
+    [
+     128,
+     144
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "w",
+   "fps": 3
+  },
+  "ocean_in_sand_e": {
+   "frames": [
+    [
+     144,
+     144
+    ],
+    [
+     160,
+     144
+    ],
+    [
+     176,
+     144
+    ],
+    [
+     192,
+     144
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "e",
+   "fps": 3
+  },
+  "ocean_in_sand_nw": {
+   "frames": [
+    [
+     208,
+     144
+    ],
+    [
+     224,
+     144
+    ],
+    [
+     240,
+     144
+    ],
+    [
+     0,
+     160
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "nw",
+   "fps": 3
+  },
+  "ocean_in_sand_ne": {
+   "frames": [
+    [
+     16,
+     160
+    ],
+    [
+     32,
+     160
+    ],
+    [
+     48,
+     160
+    ],
+    [
+     64,
+     160
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "ne",
+   "fps": 3
+  },
+  "ocean_in_sand_sw": {
+   "frames": [
+    [
+     80,
+     160
+    ],
+    [
+     96,
+     160
+    ],
+    [
+     112,
+     160
+    ],
+    [
+     128,
+     160
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "sw",
+   "fps": 3
+  },
+  "ocean_in_sand_se": {
+   "frames": [
+    [
+     144,
+     160
+    ],
+    [
+     160,
+     160
+    ],
+    [
+     176,
+     160
+    ],
+    [
+     192,
+     160
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "se",
+   "fps": 3
+  },
+  "ocean_in_sand_inw": {
+   "frames": [
+    [
+     208,
+     160
+    ],
+    [
+     224,
+     160
+    ],
+    [
+     240,
+     160
+    ],
+    [
+     0,
+     176
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "inw",
+   "fps": 3
+  },
+  "ocean_in_sand_ine": {
+   "frames": [
+    [
+     16,
+     176
+    ],
+    [
+     32,
+     176
+    ],
+    [
+     48,
+     176
+    ],
+    [
+     64,
+     176
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "ine",
+   "fps": 3
+  },
+  "ocean_in_sand_isw": {
+   "frames": [
+    [
+     80,
+     176
+    ],
+    [
+     96,
+     176
+    ],
+    [
+     112,
+     176
+    ],
+    [
+     128,
+     176
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "isw",
+   "fps": 3
+  },
+  "ocean_in_sand_ise": {
+   "frames": [
+    [
+     144,
+     176
+    ],
+    [
+     160,
+     176
+    ],
+    [
+     176,
+     176
+    ],
+    [
+     192,
+     176
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_sand",
+   "piece": "ise",
+   "fps": 3
+  },
+  "ocean_in_rock_c": {
+   "frames": [
+    [
+     208,
+     176
+    ],
+    [
+     224,
+     176
+    ],
+    [
+     240,
+     176
+    ],
+    [
+     0,
+     192
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "c",
+   "fps": 3
+  },
+  "ocean_in_rock_n": {
+   "frames": [
+    [
+     16,
+     192
+    ],
+    [
+     32,
+     192
+    ],
+    [
+     48,
+     192
+    ],
+    [
+     64,
+     192
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "n",
+   "fps": 3
+  },
+  "ocean_in_rock_s": {
+   "frames": [
+    [
+     80,
+     192
+    ],
+    [
+     96,
+     192
+    ],
+    [
+     112,
+     192
+    ],
+    [
+     128,
+     192
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "s",
+   "fps": 3
+  },
+  "ocean_in_rock_w": {
+   "frames": [
+    [
+     144,
+     192
+    ],
+    [
+     160,
+     192
+    ],
+    [
+     176,
+     192
+    ],
+    [
+     192,
+     192
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "w",
+   "fps": 3
+  },
+  "ocean_in_rock_e": {
+   "frames": [
+    [
+     208,
+     192
+    ],
+    [
+     224,
+     192
+    ],
+    [
+     240,
+     192
+    ],
+    [
+     0,
+     208
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "e",
+   "fps": 3
+  },
+  "ocean_in_rock_nw": {
+   "frames": [
+    [
+     16,
+     208
+    ],
+    [
+     32,
+     208
+    ],
+    [
+     48,
+     208
+    ],
+    [
+     64,
+     208
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "nw",
+   "fps": 3
+  },
+  "ocean_in_rock_ne": {
+   "frames": [
+    [
+     80,
+     208
+    ],
+    [
+     96,
+     208
+    ],
+    [
+     112,
+     208
+    ],
+    [
+     128,
+     208
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "ne",
+   "fps": 3
+  },
+  "ocean_in_rock_sw": {
+   "frames": [
+    [
+     144,
+     208
+    ],
+    [
+     160,
+     208
+    ],
+    [
+     176,
+     208
+    ],
+    [
+     192,
+     208
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "sw",
+   "fps": 3
+  },
+  "ocean_in_rock_se": {
+   "frames": [
+    [
+     208,
+     208
+    ],
+    [
+     224,
+     208
+    ],
+    [
+     240,
+     208
+    ],
+    [
+     0,
+     224
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "se",
+   "fps": 3
+  },
+  "ocean_in_rock_inw": {
+   "frames": [
+    [
+     16,
+     224
+    ],
+    [
+     32,
+     224
+    ],
+    [
+     48,
+     224
+    ],
+    [
+     64,
+     224
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "inw",
+   "fps": 3
+  },
+  "ocean_in_rock_ine": {
+   "frames": [
+    [
+     80,
+     224
+    ],
+    [
+     96,
+     224
+    ],
+    [
+     112,
+     224
+    ],
+    [
+     128,
+     224
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "ine",
+   "fps": 3
+  },
+  "ocean_in_rock_isw": {
+   "frames": [
+    [
+     144,
+     224
+    ],
+    [
+     160,
+     224
+    ],
+    [
+     176,
+     224
+    ],
+    [
+     192,
+     224
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "isw",
+   "fps": 3
+  },
+  "ocean_in_rock_ise": {
+   "frames": [
+    [
+     208,
+     224
+    ],
+    [
+     224,
+     224
+    ],
+    [
+     240,
+     224
+    ],
+    [
+     0,
+     240
+    ]
+   ],
+   "walkable": false,
+   "group": "autotile",
+   "autotile": "ocean_in_rock",
+   "piece": "ise",
+   "fps": 3
+  }
+ },
+ "autotiles": {
+  "sand_on_grass": {
+   "pieces": {
+    "c": "sand_on_grass_c",
+    "n": "sand_on_grass_n",
+    "s": "sand_on_grass_s",
+    "w": "sand_on_grass_w",
+    "e": "sand_on_grass_e",
+    "nw": "sand_on_grass_nw",
+    "ne": "sand_on_grass_ne",
+    "sw": "sand_on_grass_sw",
+    "se": "sand_on_grass_se",
+    "inw": "sand_on_grass_inw",
+    "ine": "sand_on_grass_ine",
+    "isw": "sand_on_grass_isw",
+    "ise": "sand_on_grass_ise"
+   }
+  },
+  "dirt_on_grass": {
+   "pieces": {
+    "c": "dirt_on_grass_c",
+    "n": "dirt_on_grass_n",
+    "s": "dirt_on_grass_s",
+    "w": "dirt_on_grass_w",
+    "e": "dirt_on_grass_e",
+    "nw": "dirt_on_grass_nw",
+    "ne": "dirt_on_grass_ne",
+    "sw": "dirt_on_grass_sw",
+    "se": "dirt_on_grass_se",
+    "inw": "dirt_on_grass_inw",
+    "ine": "dirt_on_grass_ine",
+    "isw": "dirt_on_grass_isw",
+    "ise": "dirt_on_grass_ise"
+   }
+  },
+  "tall_on_grass": {
+   "pieces": {
+    "c": "tall_on_grass_c",
+    "n": "tall_on_grass_n",
+    "s": "tall_on_grass_s",
+    "w": "tall_on_grass_w",
+    "e": "tall_on_grass_e",
+    "nw": "tall_on_grass_nw",
+    "ne": "tall_on_grass_ne",
+    "sw": "tall_on_grass_sw",
+    "se": "tall_on_grass_se",
+    "inw": "tall_on_grass_inw",
+    "ine": "tall_on_grass_ine",
+    "isw": "tall_on_grass_isw",
+    "ise": "tall_on_grass_ise"
+   }
+  },
+  "lagoon_in_sand": {
+   "pieces": {
+    "c": "lagoon_in_sand_c",
+    "n": "lagoon_in_sand_n",
+    "s": "lagoon_in_sand_s",
+    "w": "lagoon_in_sand_w",
+    "e": "lagoon_in_sand_e",
+    "nw": "lagoon_in_sand_nw",
+    "ne": "lagoon_in_sand_ne",
+    "sw": "lagoon_in_sand_sw",
+    "se": "lagoon_in_sand_se",
+    "inw": "lagoon_in_sand_inw",
+    "ine": "lagoon_in_sand_ine",
+    "isw": "lagoon_in_sand_isw",
+    "ise": "lagoon_in_sand_ise"
+   }
+  },
+  "ocean_in_sand": {
+   "pieces": {
+    "c": "ocean_in_sand_c",
+    "n": "ocean_in_sand_n",
+    "s": "ocean_in_sand_s",
+    "w": "ocean_in_sand_w",
+    "e": "ocean_in_sand_e",
+    "nw": "ocean_in_sand_nw",
+    "ne": "ocean_in_sand_ne",
+    "sw": "ocean_in_sand_sw",
+    "se": "ocean_in_sand_se",
+    "inw": "ocean_in_sand_inw",
+    "ine": "ocean_in_sand_ine",
+    "isw": "ocean_in_sand_isw",
+    "ise": "ocean_in_sand_ise"
+   }
+  },
+  "ocean_in_rock": {
+   "pieces": {
+    "c": "ocean_in_rock_c",
+    "n": "ocean_in_rock_n",
+    "s": "ocean_in_rock_s",
+    "w": "ocean_in_rock_w",
+    "e": "ocean_in_rock_e",
+    "nw": "ocean_in_rock_nw",
+    "ne": "ocean_in_rock_ne",
+    "sw": "ocean_in_rock_sw",
+    "se": "ocean_in_rock_se",
+    "inw": "ocean_in_rock_inw",
+    "ine": "ocean_in_rock_ine",
+    "isw": "ocean_in_rock_isw",
+    "ise": "ocean_in_rock_ise"
+   }
+  }
+ },
+ "objects": {
+  "palm": {
+   "frames": [
+    [
+     0,
+     0
+    ],
+    [
+     48,
+     0
+    ]
+   ],
+   "w": 48,
+   "h": 64,
+   "anchor": [
+    24,
+    62
+   ],
+   "collision": {
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort",
+   "fps": 1.5
+  },
+  "palm_lean": {
+   "frames": [
+    [
+     96,
+     0
+    ],
+    [
+     144,
+     0
+    ]
+   ],
+   "w": 48,
+   "h": 64,
+   "anchor": [
+    24,
+    62
+   ],
+   "collision": {
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort",
+   "fps": 1.5
+  },
+  "palm_lean_left": {
+   "frames": [
+    [
+     192,
+     0
+    ],
+    [
+     0,
+     64
+    ]
+   ],
+   "w": 48,
+   "h": 64,
+   "anchor": [
+    24,
+    62
+   ],
+   "collision": {
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort",
+   "fps": 1.5
+  },
+  "flamboyant": {
+   "frames": [
+    [
+     48,
+     64
+    ]
+   ],
+   "w": 64,
+   "h": 48,
+   "anchor": [
+    32,
+    46
+   ],
+   "collision": {
+    "x": 24,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "mango_tree": {
+   "frames": [
+    [
+     112,
+     64
+    ]
+   ],
+   "w": 48,
+   "h": 48,
+   "anchor": [
+    24,
+    46
+   ],
+   "collision": {
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "forest_tree": {
+   "frames": [
+    [
+     160,
+     64
+    ]
+   ],
+   "w": 48,
+   "h": 48,
+   "anchor": [
+    24,
+    46
+   ],
+   "collision": {
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "litchi_tree": {
+   "frames": [
+    [
+     208,
+     64
+    ]
+   ],
+   "w": 48,
+   "h": 48,
+   "anchor": [
+    24,
+    46
+   ],
+   "collision": {
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "filao": {
+   "frames": [
+    [
+     0,
+     128
+    ]
+   ],
+   "w": 32,
+   "h": 48,
+   "anchor": [
+    16,
+    46
+   ],
+   "collision": {
+    "x": 8,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "banana": {
+   "frames": [
+    [
+     32,
+     128
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 8,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "banana_b": {
+   "frames": [
+    [
+     64,
+     128
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 8,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "mangrove": {
+   "frames": [
+    [
+     96,
+     128
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bush": {
+   "frames": [
+    [
+     128,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bush_hibiscus": {
+   "frames": [
+    [
+     144,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bush_bougainvillea": {
+   "frames": [
+    [
+     160,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bush_tea": {
+   "frames": [
+    [
+     176,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "rock": {
+   "frames": [
+    [
+     192,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "boulder": {
+   "frames": [
+    [
+     208,
+     128
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "red_rock": {
+   "frames": [
+    [
+     240,
+     128
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "sea_rock": {
+   "frames": [
+    [
+     0,
+     176
+    ],
+    [
+     32,
+     176
+    ],
+    [
+     64,
+     176
+    ],
+    [
+     96,
+     176
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort",
+   "fps": 3
+  },
+  "house_red": {
+   "frames": [
+    [
+     128,
+     176
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "house_teal": {
+   "frames": [
+    [
+     192,
+     176
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "house_pink": {
+   "frames": [
+    [
+     0,
+     240
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "house_blue": {
+   "frames": [
+    [
+     64,
+     240
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "boutik": {
+   "frames": [
+    [
+     128,
+     240
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "tin_hut": {
+   "frames": [
+    [
+     192,
+     240
+    ]
+   ],
+   "w": 48,
+   "h": 48,
+   "anchor": [
+    24,
+    46
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 48,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "chapel": {
+   "frames": [
+    [
+     0,
+     304
+    ]
+   ],
+   "w": 64,
+   "h": 80,
+   "anchor": [
+    32,
+    78
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "shop_town": {
+   "frames": [
+    [
+     64,
+     304
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "shop_city": {
+   "frames": [
+    [
+     128,
+     304
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "bus_stop": {
+   "frames": [
+    [
+     192,
+     304
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": null,
+   "layer": "ysort"
+  },
+  "town_pharmacy": {
+   "frames": [
+    [
+     0,
+     384
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "town_cafe": {
+   "frames": [
+    [
+     64,
+     384
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "town_bus_office": {
+   "frames": [
+    [
+     128,
+     384
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "town_fishmonger": {
+   "frames": [
+    [
+     192,
+     384
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "town_house_violet": {
+   "frames": [
+    [
+     0,
+     448
+    ]
+   ],
+   "w": 64,
+   "h": 64,
+   "anchor": [
+    32,
+    62
+   ],
+   "collision": {
+    "x": 0,
+    "y": 32,
+    "w": 64,
+    "h": 32
+   },
+   "layer": "ysort"
+  },
+  "stall_fruit": {
+   "frames": [
+    [
+     64,
+     448
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "stall_fish": {
+   "frames": [
+    [
+     96,
+     448
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "sign": {
+   "frames": [
+    [
+     128,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "fence_h": {
+   "frames": [
+    [
+     144,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "fence_v": {
+   "frames": [
+    [
+     160,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    15
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "crate": {
+   "frames": [
+    [
+     176,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "barrel": {
+   "frames": [
+    [
+     192,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bench": {
+   "frames": [
+    [
+     208,
+     448
+    ]
+   ],
+   "w": 32,
+   "h": 16,
+   "anchor": [
+    16,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "lamp": {
+   "frames": [
+    [
+     240,
+     448
+    ]
+   ],
+   "w": 16,
+   "h": 32,
+   "anchor": [
+    8,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "well": {
+   "frames": [
+    [
+     0,
+     512
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    30
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "flower_pot": {
+   "frames": [
+    [
+     32,
+     512
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    14
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "pirogue_red": {
+   "frames": [
+    [
+     48,
+     512
+    ]
+   ],
+   "w": 48,
+   "h": 16,
+   "anchor": [
+    24,
+    13
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "pirogue_blue": {
+   "frames": [
+    [
+     96,
+     512
+    ]
+   ],
+   "w": 48,
+   "h": 16,
+   "anchor": [
+    24,
+    13
+   ],
+   "collision": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bus_down": {
+   "frames": [
+    [
+     144,
+     512
+    ]
+   ],
+   "w": 32,
+   "h": 64,
+   "anchor": [
+    16,
+    61
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "bus_up": {
+   "frames": [
+    [
+     176,
+     512
+    ]
+   ],
+   "w": 32,
+   "h": 64,
+   "anchor": [
+    16,
+    61
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 32,
+    "h": 48
+   },
+   "layer": "ysort"
+  },
+  "bus_left": {
+   "frames": [
+    [
+     0,
+     576
+    ]
+   ],
+   "w": 64,
+   "h": 32,
+   "anchor": [
+    32,
+    29
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bus_right": {
+   "frames": [
+    [
+     64,
+     576
+    ]
+   ],
+   "w": 64,
+   "h": 32,
+   "anchor": [
+    32,
+    29
+   ],
+   "collision": {
+    "x": 0,
+    "y": 16,
+    "w": 64,
+    "h": 16
+   },
+   "layer": "ysort"
+  },
+  "bike_down": {
+   "frames": [
+    [
+     128,
+     576
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    28
+   ],
+   "collision": null,
+   "layer": "ysort"
+  },
+  "bike_up": {
+   "frames": [
+    [
+     160,
+     576
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    28
+   ],
+   "collision": null,
+   "layer": "ysort"
+  },
+  "bike_left": {
+   "frames": [
+    [
+     192,
+     576
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    28
+   ],
+   "collision": null,
+   "layer": "ysort"
+  },
+  "bike_right": {
+   "frames": [
+    [
+     224,
+     576
+    ]
+   ],
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    16,
+    28
+   ],
+   "collision": null,
+   "layer": "ysort"
+  },
+  "shadow": {
+   "frames": [
+    [
+     0,
+     608
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    13
+   ],
+   "collision": null,
+   "layer": "ground"
+  },
+  "dodo": {
+   "frames": [
+    [
+     16,
+     608
+    ],
+    [
+     32,
+     608
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    15
+   ],
+   "collision": null,
+   "layer": "ysort",
+   "fps": 2
+  },
+  "tortoise": {
+   "frames": [
+    [
+     48,
+     608
+    ],
+    [
+     64,
+     608
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    15
+   ],
+   "collision": null,
+   "layer": "ysort",
+   "fps": 2
+  },
+  "crab": {
+   "frames": [
+    [
+     80,
+     608
+    ],
+    [
+     96,
+     608
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    15
+   ],
+   "collision": null,
+   "layer": "ysort",
+   "fps": 3
+  },
+  "fody": {
+   "frames": [
+    [
+     112,
+     608
+    ],
+    [
+     128,
+     608
+    ]
+   ],
+   "w": 16,
+   "h": 16,
+   "anchor": [
+    8,
+    15
+   ],
+   "collision": null,
+   "layer": "ysort",
+   "fps": 3
+  }
+ },
+ "characters": {
+  "frameW": 16,
+  "frameH": 24,
+  "anchor": [
+   8,
+   22
+  ],
+  "directions": [
+   "down",
+   "up",
+   "left",
+   "right"
+  ],
+  "framesPerDirection": 3,
+  "walkCycle": [
+   1,
+   0,
+   2,
+   0
+  ],
+  "walkFps": 8,
+  "rows": {
+   "player": 0
+  },
+  "npcs": [
+   {
+    "index": 0,
+    "row": 1,
+    "role": "fruit seller"
+   },
+   {
+    "index": 1,
+    "row": 2,
+    "role": "fish seller"
+   },
+   {
+    "index": 2,
+    "row": 3,
+    "role": "cane cutter"
+   },
+   {
+    "index": 3,
+    "row": 4,
+    "role": "basket weaver"
+   },
+   {
+    "index": 4,
+    "row": 5,
+    "role": "hall caretaker"
+   },
+   {
+    "index": 5,
+    "row": 6,
+    "role": "radio host"
+   },
+   {
+    "index": 6,
+    "row": 7,
+    "role": "bike mechanic"
+   },
+   {
+    "index": 7,
+    "row": 8,
+    "role": "bus conductor"
+   },
+   {
+    "index": 8,
+    "row": 9,
+    "role": "ravann drummer"
+   },
+   {
+    "index": 9,
+    "row": 10,
+    "role": "water vendor"
+   },
+   {
+    "index": 10,
+    "row": 11,
+    "role": "dholl puri cook"
+   },
+   {
+    "index": 11,
+    "row": 12,
+    "role": "sound recordist"
+   },
+   {
+    "index": 12,
+    "row": 13,
+    "role": "bird counter"
+   },
+   {
+    "index": 13,
+    "row": 14,
+    "role": "kitchen musician"
+   },
+   {
+    "index": 14,
+    "row": 15,
+    "role": "tea seller"
+   },
+   {
+    "index": 15,
+    "row": 16,
+    "role": "coconut seller"
+   },
+   {
+    "index": 16,
+    "row": 17,
+    "role": "sky watcher"
+   },
+   {
+    "index": 17,
+    "row": 18,
+    "role": "student"
+   },
+   {
+    "index": 18,
+    "row": 19,
+    "role": "alouda seller"
+   },
+   {
+    "index": 19,
+    "row": 20,
+    "role": "concert organiser"
+   },
+   {
+    "index": 20,
+    "row": 21,
+    "role": "boat mender"
+   },
+   {
+    "index": 21,
+    "row": 22,
+    "role": "spice seller"
+   },
+   {
+    "index": 22,
+    "row": 23,
+    "role": "radio bus caller"
+   },
+   {
+    "index": 23,
+    "row": 24,
+    "role": "banana seller"
+   },
+   {
+    "index": 24,
+    "row": 25,
+    "role": "tree tagger"
+   },
+   {
+    "index": 25,
+    "row": 26,
+    "role": "tea picker"
+   },
+   {
+    "index": 26,
+    "row": 27,
+    "role": "courier"
+   },
+   {
+    "index": 27,
+    "row": 28,
+    "role": "live presenter"
+   },
+   {
+    "index": 28,
+    "row": 29,
+    "role": "fisher"
+   },
+   {
+    "index": 29,
+    "row": 30,
+    "role": "boat painter"
+   },
+   {
+    "index": 30,
+    "row": 31,
+    "role": "beach food seller"
+   },
+   {
+    "index": 31,
+    "row": 32,
+    "role": "diver"
+   },
+   {
+    "index": 32,
+    "row": 33,
+    "role": "sega musician"
+   },
+   {
+    "index": 33,
+    "row": 34,
+    "role": "weaver"
+   },
+   {
+    "index": 34,
+    "row": 35,
+    "role": "grandmother"
+   },
+   {
+    "index": 35,
+    "row": 36,
+    "role": "child"
+   },
+   {
+    "index": 36,
+    "row": 37,
+    "role": "teen surfer"
+   },
+   {
+    "index": 37,
+    "row": 38,
+    "role": "beach walker"
+   },
+   {
+    "index": 38,
+    "row": 39,
+    "role": "student"
+   },
+   {
+    "index": 39,
+    "row": 40,
+    "role": "retired captain"
+   },
+   {
+    "index": 40,
+    "row": 41,
+    "role": "cane cutter"
+   },
+   {
+    "index": 41,
+    "row": 42,
+    "role": "roti cook"
+   },
+   {
+    "index": 42,
+    "row": 43,
+    "role": "fruit seller"
+   },
+   {
+    "index": 43,
+    "row": 44,
+    "role": "tractor mechanic"
+   },
+   {
+    "index": 44,
+    "row": 45,
+    "role": "bee keeper"
+   },
+   {
+    "index": 45,
+    "row": 46,
+    "role": "gardener"
+   },
+   {
+    "index": 46,
+    "row": 47,
+    "role": "grandmother"
+   },
+   {
+    "index": 47,
+    "row": 48,
+    "role": "farm boy"
+   },
+   {
+    "index": 48,
+    "row": 49,
+    "role": "farm student"
+   },
+   {
+    "index": 49,
+    "row": 50,
+    "role": "cyclist"
+   },
+   {
+    "index": 50,
+    "row": 51,
+    "role": "farm mother"
+   },
+   {
+    "index": 51,
+    "row": 52,
+    "role": "grandfather"
+   },
+   {
+    "index": 52,
+    "row": 53,
+    "role": "boat guide"
+   },
+   {
+    "index": 53,
+    "row": 54,
+    "role": "angler"
+   },
+   {
+    "index": 54,
+    "row": 55,
+    "role": "bird watcher"
+   },
+   {
+    "index": 55,
+    "row": 56,
+    "role": "market cook"
+   },
+   {
+    "index": 56,
+    "row": 57,
+    "role": "basket maker"
+   },
+   {
+    "index": 57,
+    "row": 58,
+    "role": "botanist"
+   },
+   {
+    "index": 58,
+    "row": 59,
+    "role": "river kid"
+   },
+   {
+    "index": 59,
+    "row": 60,
+    "role": "aunt"
+   },
+   {
+    "index": 60,
+    "row": 61,
+    "role": "river traveller"
+   },
+   {
+    "index": 61,
+    "row": 62,
+    "role": "river mother"
+   },
+   {
+    "index": 62,
+    "row": 63,
+    "role": "ferry fan"
+   },
+   {
+    "index": 63,
+    "row": 64,
+    "role": "young artist"
+   },
+   {
+    "index": 64,
+    "row": 65,
+    "role": "trail guide"
+   },
+   {
+    "index": 65,
+    "row": 66,
+    "role": "bike mechanic"
+   },
+   {
+    "index": 66,
+    "row": 67,
+    "role": "photographer"
+   },
+   {
+    "index": 67,
+    "row": 68,
+    "role": "ranger"
+   },
+   {
+    "index": 68,
+    "row": 69,
+    "role": "hiker"
+   },
+   {
+    "index": 69,
+    "row": 70,
+    "role": "carpenter"
+   },
+   {
+    "index": 70,
+    "row": 71,
+    "role": "grandfather"
+   },
+   {
+    "index": 71,
+    "row": 72,
+    "role": "forest girl"
+   },
+   {
+    "index": 72,
+    "row": 73,
+    "role": "scout"
+   },
+   {
+    "index": 73,
+    "row": 74,
+    "role": "forest painter"
+   },
+   {
+    "index": 74,
+    "row": 75,
+    "role": "traveller"
+   },
+   {
+    "index": 75,
+    "row": 76,
+    "role": "forest neighbour"
+   },
+   {
+    "index": 76,
+    "row": 77,
+    "role": "tea picker"
+   },
+   {
+    "index": 77,
+    "row": 78,
+    "role": "tea taster"
+   },
+   {
+    "index": 78,
+    "row": 79,
+    "role": "baker"
+   },
+   {
+    "index": 79,
+    "row": 80,
+    "role": "weather observer"
+   },
+   {
+    "index": 80,
+    "row": 81,
+    "role": "florist"
+   },
+   {
+    "index": 81,
+    "row": 82,
+    "role": "music teacher"
+   },
+   {
+    "index": 82,
+    "row": 83,
+    "role": "hills girl"
+   },
+   {
+    "index": 83,
+    "row": 84,
+    "role": "young hiker"
+   },
+   {
+    "index": 84,
+    "row": 85,
+    "role": "grandmother"
+   },
+   {
+    "index": 85,
+    "row": 86,
+    "role": "tea family"
+   },
+   {
+    "index": 86,
+    "row": 87,
+    "role": "student"
+   },
+   {
+    "index": 87,
+    "row": 88,
+    "role": "tea traveller"
+   },
+   {
+    "index": 88,
+    "row": 89,
+    "role": "cloth seller"
+   },
+   {
+    "index": 89,
+    "row": 90,
+    "role": "bus driver"
+   },
+   {
+    "index": 90,
+    "row": 91,
+    "role": "shopkeeper"
+   },
+   {
+    "index": 91,
+    "row": 92,
+    "role": "hairdresser"
+   },
+   {
+    "index": 92,
+    "row": 93,
+    "role": "post office clerk"
+   },
+   {
+    "index": 93,
+    "row": 94,
+    "role": "dhol vendor"
+   },
+   {
+    "index": 94,
+    "row": 95,
+    "role": "grandfather"
+   },
+   {
+    "index": 95,
+    "row": 96,
+    "role": "market kid"
+   },
+   {
+    "index": 96,
+    "row": 97,
+    "role": "student"
+   },
+   {
+    "index": 97,
+    "row": 98,
+    "role": "market shopper"
+   },
+   {
+    "index": 98,
+    "row": 99,
+    "role": "market father"
+   },
+   {
+    "index": 99,
+    "row": 100,
+    "role": "auntie"
+   },
+   {
+    "index": 100,
+    "row": 101,
+    "role": "radio host"
+   },
+   {
+    "index": 101,
+    "row": 102,
+    "role": "dock worker"
+   },
+   {
+    "index": 102,
+    "row": 103,
+    "role": "chef"
+   },
+   {
+    "index": 103,
+    "row": 104,
+    "role": "reporter"
+   },
+   {
+    "index": 104,
+    "row": 105,
+    "role": "ship model maker"
+   },
+   {
+    "index": 105,
+    "row": 106,
+    "role": "artist"
+   },
+   {
+    "index": 106,
+    "row": 107,
+    "role": "old sailor"
+   },
+   {
+    "index": 107,
+    "row": 108,
+    "role": "harbour kid"
+   },
+   {
+    "index": 108,
+    "row": 109,
+    "role": "skater"
+   },
+   {
+    "index": 109,
+    "row": 110,
+    "role": "ferry traveller"
+   },
+   {
+    "index": 110,
+    "row": 111,
+    "role": "harbour mother"
+   },
+   {
+    "index": 111,
+    "row": 112,
+    "role": "uncle"
+   }
+  ]
+ },
+ "items": {
+  "coconut": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pineapple": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "litchi": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "mango": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "banana_bunch": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "fish": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "shell": {
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pearl": {
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "dholl_puri": {
+   "x": 0,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "tea_leaf": {
+   "x": 16,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "vanilla": {
+   "x": 32,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "sugar_cane": {
+   "x": 48,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "herbal_tea": {
+   "x": 64,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "rupee_coin": {
+   "x": 80,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "key": {
+   "x": 96,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "map_scroll": {
+   "x": 112,
+   "y": 16,
+   "w": 16,
+   "h": 16
+  },
+  "letter": {
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "bus_ticket": {
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "bicycle_bell": {
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "radio_recorder": {
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "chest": {
+   "x": 64,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "chest_open": {
+   "x": 80,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "alouda": {
+   "x": 96,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  },
+  "gateau_piment": {
+   "x": 112,
+   "y": 32,
+   "w": 16,
+   "h": 16
+  }
+ },
+ "art": {
+  "keyArt": "/assets/art/key-art.png",
+  "titleBackground": "/assets/art/title-bg.png"
+ }
+}

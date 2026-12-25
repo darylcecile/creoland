@@ -1,0 +1,683 @@
+{
+  "file": "music.wav",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bitDepth": 24,
+  "duration": 30,
+  "bpm": 120,
+  "meter": "4/4 with a 12/8 séga shuffle (3 triplet eighths per beat)",
+  "key": "A major",
+  "tuning": "A4 = 440 Hz",
+  "beat": 0.5,
+  "bar": 2,
+  "triplet": 0.16666666666666666,
+  "loudness": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -1.6,
+    "rangeLu": 3.7
+  },
+  "sections": [
+    {
+      "name": "Hook",
+      "start": 0,
+      "end": 4,
+      "bars": [
+        1,
+        2
+      ],
+      "energy": "intro: triyang + maravann, light plucks, bell hint, riser"
+    },
+    {
+      "name": "Explore",
+      "start": 4,
+      "end": 8,
+      "bars": [
+        3,
+        4
+      ],
+      "energy": "drop: full séga groove, bass, lead call"
+    },
+    {
+      "name": "Chat",
+      "start": 8,
+      "end": 12,
+      "bars": [
+        5,
+        6
+      ],
+      "energy": "groove, lead answer"
+    },
+    {
+      "name": "Learn",
+      "start": 12,
+      "end": 16,
+      "bars": [
+        7,
+        8
+      ],
+      "energy": "lift: denser plucks, sequence up, roll + riser"
+    },
+    {
+      "name": "Play",
+      "start": 16,
+      "end": 20,
+      "bars": [
+        9,
+        10
+      ],
+      "energy": "chorus: highest energy, bell counter-melody"
+    },
+    {
+      "name": "Travel",
+      "start": 20,
+      "end": 24,
+      "bars": [
+        11,
+        12
+      ],
+      "energy": "chorus continues, roll into breakdown"
+    },
+    {
+      "name": "Map",
+      "start": 24,
+      "end": 26,
+      "bars": [
+        13,
+        13
+      ],
+      "energy": "breakdown: drums out, rising arpeggio, riser + roll"
+    },
+    {
+      "name": "End card",
+      "start": 26,
+      "end": 30,
+      "bars": [
+        14,
+        15
+      ],
+      "energy": "final hit, tag, button at 29.0, silent at 30.0"
+    }
+  ],
+  "bars": [
+    {
+      "bar": 1,
+      "start": 0,
+      "section": "Hook",
+      "chords": [
+        "A"
+      ]
+    },
+    {
+      "bar": 2,
+      "start": 2,
+      "section": "Hook",
+      "chords": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "bar": 3,
+      "start": 4,
+      "section": "Explore",
+      "chords": [
+        "A"
+      ]
+    },
+    {
+      "bar": 4,
+      "start": 6,
+      "section": "Explore",
+      "chords": [
+        "E"
+      ]
+    },
+    {
+      "bar": 5,
+      "start": 8,
+      "section": "Chat",
+      "chords": [
+        "A"
+      ]
+    },
+    {
+      "bar": 6,
+      "start": 10,
+      "section": "Chat",
+      "chords": [
+        "E",
+        "A"
+      ]
+    },
+    {
+      "bar": 7,
+      "start": 12,
+      "section": "Learn",
+      "chords": [
+        "D"
+      ]
+    },
+    {
+      "bar": 8,
+      "start": 14,
+      "section": "Learn",
+      "chords": [
+        "E"
+      ]
+    },
+    {
+      "bar": 9,
+      "start": 16,
+      "section": "Play",
+      "chords": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "bar": 10,
+      "start": 18,
+      "section": "Play",
+      "chords": [
+        "F#m",
+        "D"
+      ]
+    },
+    {
+      "bar": 11,
+      "start": 20,
+      "section": "Travel",
+      "chords": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "bar": 12,
+      "start": 22,
+      "section": "Travel",
+      "chords": [
+        "D",
+        "E"
+      ]
+    },
+    {
+      "bar": 13,
+      "start": 24,
+      "section": "Map",
+      "chords": [
+        "D",
+        "E"
+      ]
+    },
+    {
+      "bar": 14,
+      "start": 26,
+      "section": "End card",
+      "chords": [
+        "A"
+      ]
+    },
+    {
+      "bar": 15,
+      "start": 28,
+      "section": "End card",
+      "chords": [
+        "E",
+        "A"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "time": 0,
+      "bar": 1,
+      "beat": 1
+    },
+    {
+      "time": 0.5,
+      "bar": 1,
+      "beat": 2
+    },
+    {
+      "time": 1,
+      "bar": 1,
+      "beat": 3
+    },
+    {
+      "time": 1.5,
+      "bar": 1,
+      "beat": 4
+    },
+    {
+      "time": 2,
+      "bar": 2,
+      "beat": 1
+    },
+    {
+      "time": 2.5,
+      "bar": 2,
+      "beat": 2
+    },
+    {
+      "time": 3,
+      "bar": 2,
+      "beat": 3
+    },
+    {
+      "time": 3.5,
+      "bar": 2,
+      "beat": 4
+    },
+    {
+      "time": 4,
+      "bar": 3,
+      "beat": 1
+    },
+    {
+      "time": 4.5,
+      "bar": 3,
+      "beat": 2
+    },
+    {
+      "time": 5,
+      "bar": 3,
+      "beat": 3
+    },
+    {
+      "time": 5.5,
+      "bar": 3,
+      "beat": 4
+    },
+    {
+      "time": 6,
+      "bar": 4,
+      "beat": 1
+    },
+    {
+      "time": 6.5,
+      "bar": 4,
+      "beat": 2
+    },
+    {
+      "time": 7,
+      "bar": 4,
+      "beat": 3
+    },
+    {
+      "time": 7.5,
+      "bar": 4,
+      "beat": 4
+    },
+    {
+      "time": 8,
+      "bar": 5,
+      "beat": 1
+    },
+    {
+      "time": 8.5,
+      "bar": 5,
+      "beat": 2
+    },
+    {
+      "time": 9,
+      "bar": 5,
+      "beat": 3
+    },
+    {
+      "time": 9.5,
+      "bar": 5,
+      "beat": 4
+    },
+    {
+      "time": 10,
+      "bar": 6,
+      "beat": 1
+    },
+    {
+      "time": 10.5,
+      "bar": 6,
+      "beat": 2
+    },
+    {
+      "time": 11,
+      "bar": 6,
+      "beat": 3
+    },
+    {
+      "time": 11.5,
+      "bar": 6,
+      "beat": 4
+    },
+    {
+      "time": 12,
+      "bar": 7,
+      "beat": 1
+    },
+    {
+      "time": 12.5,
+      "bar": 7,
+      "beat": 2
+    },
+    {
+      "time": 13,
+      "bar": 7,
+      "beat": 3
+    },
+    {
+      "time": 13.5,
+      "bar": 7,
+      "beat": 4
+    },
+    {
+      "time": 14,
+      "bar": 8,
+      "beat": 1
+    },
+    {
+      "time": 14.5,
+      "bar": 8,
+      "beat": 2
+    },
+    {
+      "time": 15,
+      "bar": 8,
+      "beat": 3
+    },
+    {
+      "time": 15.5,
+      "bar": 8,
+      "beat": 4
+    },
+    {
+      "time": 16,
+      "bar": 9,
+      "beat": 1
+    },
+    {
+      "time": 16.5,
+      "bar": 9,
+      "beat": 2
+    },
+    {
+      "time": 17,
+      "bar": 9,
+      "beat": 3
+    },
+    {
+      "time": 17.5,
+      "bar": 9,
+      "beat": 4
+    },
+    {
+      "time": 18,
+      "bar": 10,
+      "beat": 1
+    },
+    {
+      "time": 18.5,
+      "bar": 10,
+      "beat": 2
+    },
+    {
+      "time": 19,
+      "bar": 10,
+      "beat": 3
+    },
+    {
+      "time": 19.5,
+      "bar": 10,
+      "beat": 4
+    },
+    {
+      "time": 20,
+      "bar": 11,
+      "beat": 1
+    },
+    {
+      "time": 20.5,
+      "bar": 11,
+      "beat": 2
+    },
+    {
+      "time": 21,
+      "bar": 11,
+      "beat": 3
+    },
+    {
+      "time": 21.5,
+      "bar": 11,
+      "beat": 4
+    },
+    {
+      "time": 22,
+      "bar": 12,
+      "beat": 1
+    },
+    {
+      "time": 22.5,
+      "bar": 12,
+      "beat": 2
+    },
+    {
+      "time": 23,
+      "bar": 12,
+      "beat": 3
+    },
+    {
+      "time": 23.5,
+      "bar": 12,
+      "beat": 4
+    },
+    {
+      "time": 24,
+      "bar": 13,
+      "beat": 1
+    },
+    {
+      "time": 24.5,
+      "bar": 13,
+      "beat": 2
+    },
+    {
+      "time": 25,
+      "bar": 13,
+      "beat": 3
+    },
+    {
+      "time": 25.5,
+      "bar": 13,
+      "beat": 4
+    },
+    {
+      "time": 26,
+      "bar": 14,
+      "beat": 1
+    },
+    {
+      "time": 26.5,
+      "bar": 14,
+      "beat": 2
+    },
+    {
+      "time": 27,
+      "bar": 14,
+      "beat": 3
+    },
+    {
+      "time": 27.5,
+      "bar": 14,
+      "beat": 4
+    },
+    {
+      "time": 28,
+      "bar": 15,
+      "beat": 1
+    },
+    {
+      "time": 28.5,
+      "bar": 15,
+      "beat": 2
+    },
+    {
+      "time": 29,
+      "bar": 15,
+      "beat": 3
+    },
+    {
+      "time": 29.5,
+      "bar": 15,
+      "beat": 4
+    }
+  ],
+  "hits": [
+    {
+      "at": 0,
+      "label": "ravann call (lapel) opens the hook"
+    },
+    {
+      "at": 2,
+      "label": "bell hint A5 (headline word 1)"
+    },
+    {
+      "at": 2.5,
+      "label": "bell hint C#6 (headline word 2)"
+    },
+    {
+      "at": 3,
+      "label": "bell hint E6 (headline word 3), riser starts"
+    },
+    {
+      "at": 4,
+      "label": "drop"
+    },
+    {
+      "at": 16,
+      "label": "chorus lift"
+    },
+    {
+      "at": 20,
+      "label": "chorus, second half"
+    },
+    {
+      "at": 24,
+      "label": "breakdown impact, drums drop"
+    },
+    {
+      "at": 26,
+      "label": "final hit"
+    },
+    {
+      "at": 29,
+      "label": "button"
+    }
+  ],
+  "crashes": [
+    {
+      "at": 4,
+      "level": 0.8
+    },
+    {
+      "at": 16,
+      "level": 1
+    },
+    {
+      "at": 20,
+      "level": 0.6
+    },
+    {
+      "at": 24,
+      "level": 0.9
+    },
+    {
+      "at": 26,
+      "level": 1
+    },
+    {
+      "at": 29,
+      "level": 0.5
+    }
+  ],
+  "risers": [
+    {
+      "start": 3,
+      "end": 4
+    },
+    {
+      "start": 15,
+      "end": 16
+    },
+    {
+      "start": 25,
+      "end": 26
+    }
+  ],
+  "rolls": [
+    {
+      "start": 3.5,
+      "end": 4
+    },
+    {
+      "start": 15.5,
+      "end": 16
+    },
+    {
+      "start": 23.5,
+      "end": 24
+    },
+    {
+      "start": 25.5,
+      "end": 26
+    }
+  ],
+  "breakdownArpeggio": [
+    {
+      "at": 24,
+      "note": "F#4"
+    },
+    {
+      "at": 24.25,
+      "note": "A4"
+    },
+    {
+      "at": 24.5,
+      "note": "D5"
+    },
+    {
+      "at": 24.75,
+      "note": "F#5"
+    },
+    {
+      "at": 25,
+      "note": "G#5"
+    },
+    {
+      "at": 25.25,
+      "note": "B5"
+    },
+    {
+      "at": 25.5,
+      "note": "E6"
+    },
+    {
+      "at": 25.75,
+      "note": "G#6"
+    }
+  ],
+  "fadeOut": {
+    "start": 29.5,
+    "end": 30
+  },
+  "leadRests": [
+    {
+      "start": 0,
+      "end": 4,
+      "why": "intro: only bell hints at 2.0 / 2.5 / 3.0, room for \"Bonzour!\" at 0.5"
+    },
+    {
+      "start": 28,
+      "end": 28.83,
+      "why": "room for \"Bonzour zot tou!\" at 28.0"
+    }
+  ]
+}

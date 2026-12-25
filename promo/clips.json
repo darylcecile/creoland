@@ -1,0 +1,88 @@
+{
+  "dir": "assets/clips",
+  "shots": [
+    {
+      "clip": "walk", "start": 4, "duration": 4,
+      "sync": {"event": "release", "at": 7},
+      "camera": [
+        {"x": 960, "y": 528, "zoom": 1.5},
+        {"at": 7, "over": 0.4, "x": 912, "y": 500, "zoom": 2.25}
+      ]
+    },
+    {
+      "clip": "dialog", "start": 8, "duration": 4,
+      "sync": {"event": "correct", "at": 9.5},
+      "camera": [
+        {"x": 960, "y": 620, "zoom": 1.14},
+        {"at": 8, "over": 1.5, "x": 960, "y": 613, "zoom": 1.18, "ease": "none"},
+        {"at": 9.5, "over": 2.2, "x": 960, "y": 632, "zoom": 1.23, "ease": "none"}
+      ]
+    },
+    {
+      "id": "words", "clip": "words", "start": 12, "duration": 2,
+      "sync": {"event": "tooltip", "at": 13},
+      "camera": [
+        {"x": 960, "y": 648, "zoom": 1.21},
+        {"at": 12, "over": 2, "x": 960, "y": 640, "zoom": 1.25, "ease": "none"}
+      ]
+    },
+    {
+      "id": "typing", "clip": "words", "start": 14, "duration": 1,
+      "sync": {"event": "key", "at": 14.1667},
+      "camera": [{"x": 960, "y": 640, "zoom": 1.25}]
+    },
+    {
+      "id": "typed", "clip": "words", "start": 15, "duration": 1,
+      "sync": {"event": "correct", "at": 15},
+      "camera": [{"x": 960, "y": 586, "zoom": 1.11}]
+    },
+    {
+      "clip": "sega", "start": 16, "duration": 1,
+      "sync": {"event": "pad", "nth": 4, "at": 16.5},
+      "camera": [{"x": 682, "y": 610, "zoom": 1.06}]
+    },
+    {
+      "clip": "market", "start": 17, "duration": 1,
+      "sync": {"event": "tap", "nth": 3, "at": 17.5},
+      "camera": [{"x": 682, "y": 502, "zoom": 1.06}]
+    },
+    {
+      "clip": "kitchen", "start": 18, "duration": 1,
+      "sync": {"event": "tap", "nth": 3, "at": 18.5},
+      "camera": [{"x": 682, "y": 497, "zoom": 1.06}]
+    },
+    {
+      "clip": "festival", "start": 19, "duration": 1,
+      "sync": {"event": "tap", "nth": 2, "at": 19.5},
+      "camera": [{"x": 682, "y": 579, "zoom": 1.06}]
+    },
+    {
+      "clip": "district-cove", "start": 20, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-cane", "start": 20.5, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-creek", "start": 21, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-ridge", "start": 21.5, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-heights", "start": 22, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-junction", "start": 22.5, "duration": 0.5, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    },
+    {
+      "clip": "district-harbour", "start": 23, "duration": 1, "in": 0.5,
+      "camera": [{"x": 960, "y": 636, "zoom": 1.5}]
+    }
+  ]
+}

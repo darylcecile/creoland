@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+dist/
+.DS_Store
+.env*
+!.env.example
+*.tsbuildinfo
+.groundwork/tasks/
+.groundwork/plans/
+.groundwork/tmp/

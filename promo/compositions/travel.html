@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+  </style>
+  <div id="root" data-composition-id="travel" data-width="1920" data-height="1080">
+    <div id="travel-cap" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/map.png" alt="" />7 districts to discover</div></div>
+    </div>
+    <div id="travel-d1" class="strip chip clip" data-start="0" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Coconut Cove<span class="count">1/7</span></div></div></div>
+    <div id="travel-d2" class="strip chip clip" data-start="0.5" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Cane Crossroads<span class="count">2/7</span></div></div></div>
+    <div id="travel-d3" class="strip chip clip" data-start="1" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Mangrove Creek<span class="count">3/7</span></div></div></div>
+    <div id="travel-d4" class="strip chip clip" data-start="1.5" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Ebony Ridge<span class="count">4/7</span></div></div></div>
+    <div id="travel-d5" class="strip chip clip" data-start="2" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Tea Heights<span class="count">5/7</span></div></div></div>
+    <div id="travel-d6" class="strip chip clip" data-start="2.5" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Market Junction<span class="count">6/7</span></div></div></div>
+    <div id="travel-d7" class="strip chip clip" data-start="3" data-duration="0.5" data-track-index="2"><div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Harbour City<span class="count">7/7</span></div></div></div>
+  </div>
+  <script>
+    // Local time: 0 is 20.0 in the film. A new district on every beat. The first chip lands on the flag, and the flag then clears.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#travel-cap", 0.25, 3.36);
+    for (let i = 0; i < 7; i++) Kit.slam(tl, `#travel-d${i + 1} .lift`, i / 2, { scale: 1.4, duration: 0.07 });
+    window.__timelines["travel"] = tl;
+  </script>
+</template>

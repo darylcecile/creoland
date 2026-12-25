@@ -1,0 +1,12 @@
+{
+  "name": "creoland-promo-capture",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs",
+    "smoothness": "node smoothness.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.64.0"
+  }
+}

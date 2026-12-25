@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #end-stage { position: absolute; inset: 0; background: var(--sea); }
+    #end-rays { position: absolute; left: -540px; top: -1220px; width: 3000px; height: 3000px; background: repeating-conic-gradient(#43a19a 0 9deg, var(--sea) 9deg 18deg); -webkit-mask: radial-gradient(circle, #000 20%, transparent 68%); mask: radial-gradient(circle, #000 20%, transparent 68%); }
+    #end-confetti, #end-confetti i { position: absolute; left: 0; top: 0; }
+
+    /* Scenery uses the same 10× art pixel as the characters. */
+    #end-ground { position: absolute; left: -20px; right: -20px; top: 940px; height: 200px; background: url('assets/images/grass.png') 0 0 / 160px 160px; border-top: 10px solid var(--ink); box-shadow: inset 0 10px #c4f26b; }
+    .palm { position: absolute; top: 340px; width: 480px; height: 640px; background: url('assets/images/palm.png') 0 0 / 960px 640px; transform-origin: 50% 100%; }
+    #end-palm1 { left: -150px; }
+    #end-palm2 { left: 1590px; }
+    .hibiscus { position: absolute; top: 800px; width: 160px; height: 160px; transform-origin: 50% 100%; }
+    #end-bush1 { left: 200px; }
+    #end-bush2 { left: 1510px; }
+
+    #end-logo { position: absolute; top: 44px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 40px; }
+    #end-logo img { width: 208px; height: 208px; filter: drop-shadow(0 14px 0 var(--ink)); }
+    #end-logo .title { font-size: 320px; line-height: 280px; letter-spacing: 4px; -webkit-text-stroke-width: 40px; filter: drop-shadow(0 20px 0 var(--ink)); }
+    #end-logo span { display: inline-block; }
+    /* An ink band closes the gap that the outline leaves inside "C", "O" and "D". */
+    #end-logo span:is(:nth-child(1), :nth-child(4), :nth-child(8)) { background: linear-gradient(var(--ink) 0 0) 0 53% / 100% 24px no-repeat; }
+    #end-tagline { position: absolute; top: 352px; left: 0; right: 0; text-align: center; font-size: 104px; word-spacing: 12px; -webkit-text-stroke-width: 20px; filter: drop-shadow(0 10px 0 var(--ink)); }
+    #end-sub { top: 492px; }
+    #end-sub .panel { height: 104px; padding: 0 44px 6px; font: 600 58px/96px var(--reading); white-space: nowrap; }
+
+    .end-sprite { top: 726px; }
+    #end-player { left: 776px; background-image: url('assets/images/player.png'); }
+    #end-lina { left: 984px; background-image: url('assets/images/lina.png'); }
+    .shadow { top: 950px; width: 160px; }
+    #end-player-shadow { left: 776px; }
+    #end-lina-shadow { left: 984px; }
+    #end-bubble { left: 794px; top: 640px; transform-origin: 80px 100px; }
+  </style>
+  <div id="root" data-composition-id="end" data-width="1920" data-height="1080">
+    <div id="end-stage">
+      <div id="end-rays"></div>
+      <div id="end-palm1" class="palm px"></div>
+      <div id="end-palm2" class="palm px"></div>
+      <img id="end-bush1" class="hibiscus px" src="assets/images/hibiscus.png" alt="" />
+      <img id="end-bush2" class="hibiscus px" src="assets/images/hibiscus.png" alt="" />
+      <div id="end-ground" class="px"></div>
+      <div id="end-confetti"></div>
+      <div id="end-logo"><img class="px" src="assets/images/emblem.png" alt="" /><div class="title"><span>C</span><span>R</span><span>E</span><span>O</span><span>L</span><span>A</span><span>N</span><span>D</span></div></div>
+      <div id="end-tagline" class="title">Learn Mauritian Creole on a pixel island</div>
+      <div id="end-sub" class="strip"><div class="lift"><div class="panel">Play free in your browser · No account needed</div></div></div>
+      <div id="end-player-shadow" class="shadow"></div>
+      <div id="end-lina-shadow" class="shadow"></div>
+      <div id="end-player" class="sprite px sticker end-sprite"></div>
+      <div id="end-lina" class="sprite px sticker end-sprite"></div>
+      <div id="end-bubble" class="bubble lift">
+        <div class="panel"><strong>Bonzour zot tou!</strong><small>Hello, everyone!</small></div>
+        <i class="tail"></i>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Local time: 0 is 26.0 in the film (the final hit).
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#end-rays", { rotation: 0 }, { rotation: 16, duration: 4, ease: "none" }, 0);
+
+    // 26.0 the logo lands on the hit: its first frame is the impact squash. A short shake follows, then a wave runs through the letters.
+    tl.fromTo("#end-logo", { scaleX: 1.1, scaleY: 0.84 }, { scaleX: 1, scaleY: 1, duration: 0.3, ease: "back.out(3.5)" }, 0);
+    tl.to("#end-stage", { keyframes: { y: [0, 16, -10, 6, 0] }, duration: 0.24, ease: "none" }, 0);
+    document.querySelectorAll("#end-logo span").forEach((letter, i) => {
+      tl.to(letter, { y: -34, duration: 0.1, ease: "power2.out" }, 0.4 + i * 0.035);
+      tl.to(letter, { y: 0, duration: 0.24, ease: "back.out(3)" }, 0.5 + i * 0.035);
+    });
+
+    // The beach grows in behind it.
+    tl.fromTo("#end-ground", { y: 220 }, { y: 0, duration: 0.3, ease: "back.out(1.6)" }, 0.1);
+    ["#end-palm1", "#end-palm2", "#end-bush1", "#end-bush2"].forEach((plant, i) =>
+      Kit.pop(tl, plant, 0.2 + i * 0.05, { scale: 0.3, rotation: 0, duration: 0.36 }));
+    for (let i = 0; i < 6; i++) tl.set(".palm", { backgroundPositionX: i % 2 ? "0px" : "-480px" }, 0.5 + i * 0.5);
+
+    // Confetti in the Mauritius flag colours: a burst from behind the logo when it lands, then a steady fall from above.
+    Kit.show(tl, "#end-confetti", 0);
+    const colours = ["#ea2839", "#1a206d", "#ffd500", "#00a551"];
+    const random = Kit.rng(26);
+    const layer = document.getElementById("end-confetti");
+    const BURST = 150;
+    const pieces = Array.from({ length: BURST + 64 }, (_, i) => {
+      const el = document.createElement("i");
+      const size = 20 + Math.floor(random() * 3) * 10;
+      el.style.width = `${size}px`;
+      el.style.height = `${size}px`;
+      el.style.background = colours[i % 4];
+      layer.appendChild(el);
+      const angle = random() * Math.PI * 2;
+      const speed = 700 + random() * 3600;
+      return {
+        el,
+        burst: i < BURST,
+        x: random() * 1920,
+        delay: random() * 3.2,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed * 0.7 - 500,
+        fall: 330 + random() * 170,
+        sway: 14 + random() * 26,
+        spin: 5 + random() * 7,
+        phase: random() * 6,
+      };
+    });
+    // Burst: linear drag towards a steady fall. Rain: a steady fall that starts above the frame.
+    const drag = 3.2;
+    const clock = { t: 0 };
+    tl.fromTo(clock, { t: 0 }, {
+      t: 4, duration: 4, ease: "none",
+      onUpdate() {
+        const reach = (1 - Math.exp(-drag * clock.t)) / drag;
+        for (const p of pieces) {
+          const t = p.burst ? clock.t : Math.max(0, clock.t - 0.5 - p.delay);
+          const x = (p.burst ? 960 + p.vx * reach : p.x) + Math.sin(p.phase + t * 4) * p.sway;
+          const y = p.burst ? 200 + p.fall * t + (p.vy - p.fall) * reach : -60 + p.fall * t;
+          p.el.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px) scaleX(${Math.cos(p.phase + p.spin * t)})`;
+        }
+      },
+    }, 0);
+
+    // 26.5 the player and Lina spring up. They bop on the beat until the greeting.
+    Kit.rise(tl, "#end-player", 0.48);
+    Kit.rise(tl, "#end-lina", 0.56);
+    tl.fromTo(".shadow", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.08 }, 0.68);
+    Kit.hop(tl, "#end-player", 1.19, { height: 40 });
+    Kit.hop(tl, "#end-lina", 1.19, { height: 40 });
+
+    // 27.0 the promise, then the small print.
+    Kit.pop(tl, "#end-tagline", 1, { scale: 0.5, y: 40, rotation: 0 });
+    Kit.pop(tl, "#end-sub .lift", 1.25, { scale: 0.5, rotation: 0 });
+
+    // 28.0 they hop aside, and Lina greets everyone.
+    const aside = -380;
+    tl.to(".shadow", { x: aside, duration: 0.26, ease: "none" }, 1.74);
+    Kit.hop(tl, "#end-player", 1.69, { height: 70, x: aside });
+    Kit.hop(tl, "#end-lina", 1.69, { height: 70, x: aside });
+    Kit.pop(tl, "#end-bubble", 2, { scale: 0.4, rotation: -5 });
+    Kit.hop(tl, "#end-lina", 2.19, { height: 40 });
+    // 29.0 one last jump on the music's button.
+    Kit.hop(tl, "#end-player", 2.69, { height: 70 });
+    Kit.hop(tl, "#end-lina", 2.69, { height: 70 });
+
+    window.__timelines["end"] = tl;
+  </script>
+</template>

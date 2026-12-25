@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "art-review": {
+      "kind": "agent",
+      "command": "node .groundwork/scripts/art-review.mjs",
+      "expect": "When supplied, retain the independent screen review verdict and the exact inspected screenshots.",
+      "result": "result.json"
+    }
+  }
+}

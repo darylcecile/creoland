@@ -1,0 +1,19 @@
+{
+  "name": "creoland-promo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "media": "node scripts/media.mjs",
+    "images": "node scripts/images.mjs",
+    "preview": "npm run media && hyperframes preview",
+    "check": "npm run media && hyperframes check",
+    "stills": "node scripts/stills.mjs",
+    "render:preview": "npm run media && hyperframes render --video-frame-format png -o out/preview.mp4",
+    "render": "npm run media && hyperframes render --video-frame-format png --quality delivery --max-bitrate 17M --buffer-size 5M -o out/master.mp4 && node scripts/finish.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.72"
+  }
+}

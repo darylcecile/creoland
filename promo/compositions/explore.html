@@ -1,0 +1,18 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    /* Low, so Lina and her marker stay in view above it. */
+    #explore-cap { top: 846px; }
+  </style>
+  <div id="root" data-composition-id="explore" data-width="1920" data-height="1080">
+    <div id="explore-cap" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/emblem.png" alt="" />Explore a tropical pixel island</div></div>
+    </div>
+  </div>
+  <script>
+    // Local time: 0 is 4.0 in the film. The caption leaves at 6.85 so the push-in on Lina at 7.0 is clean.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#explore-cap", 0.5, 2.85);
+    window.__timelines["explore"] = tl;
+  </script>
+</template>

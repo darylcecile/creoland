@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #hook-stage { position: absolute; inset: 0; transform-origin: 50% 48%; }
+    #hook-art { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; transform-origin: 50% 60%; }
+    #hook-shade { position: absolute; inset: 0; background: linear-gradient(#1b234080, #1b234033 40%, transparent 60%); }
+    #hook-headline { position: absolute; top: 52px; left: 0; right: 0; text-align: center; }
+    #hook-headline span { display: inline-block; }
+    #hook-w1 { font-size: 176px; }
+    /* The outline is wide enough to fill the gap inside the "C". */
+    #hook-w2 { font-size: 272px; line-height: 224px; -webkit-text-stroke-width: 48px; transform-origin: 50% 0; }
+    #hook-w2 b { margin-left: 76px; font-weight: 400; color: var(--gold); }
+    #hook-tag { position: absolute; top: 470px; left: 1330px; transform-origin: 50% 0; --face: var(--coral); --shade: #b7353f; --shine: #ffd296; }
+    #hook-tag .panel { rotate: -4deg; }
+    #hook-tag .row { height: 112px; padding: 0 36px 8px; font-size: 92px; color: var(--paper); }
+    #hook-lina { --s: 14px; left: 848px; top: 690px; background-image: url('assets/images/lina.png'); }
+    #hook-shadow { left: 852px; top: 1006px; width: 216px; }
+    #hook-bubble { left: 1046px; top: 430px; transform-origin: 80px 280px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hook-stage">
+      <img id="hook-art" src="assets/images/key-art.png" alt="" />
+      <div id="hook-shade"></div>
+      <div id="hook-shadow" class="shadow"></div>
+      <div id="hook-lina" class="sprite px sticker"></div>
+      <div id="hook-bubble" class="bubble lift">
+        <div class="panel"><strong>Bonzour!</strong><small>Hello!</small></div>
+        <i class="tail"></i>
+      </div>
+      <div id="hook-headline" class="title">
+        <span id="hook-w1">Learn</span><br /><span id="hook-w2">Mauritian<b>Creole</b></span>
+      </div>
+      <div id="hook-tag" class="lift"><div class="panel row">Morisyen</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // The key art pushes in slowly. At 3.5 the whole stage flies at the camera and lands on the drop.
+    tl.fromTo("#hook-art", { scale: 1 }, { scale: 1.08, duration: 4, ease: "none" }, 0);
+    tl.fromTo("#hook-stage", { scale: 1, filter: "blur(0px)" }, { scale: 3.4, filter: "blur(6px)", duration: 0.5, ease: "power3.in" }, 3.5);
+
+    // 0.25 Lina springs up and greets us.
+    Kit.rise(tl, "#hook-lina", 0.23);
+    tl.fromTo("#hook-shadow", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.4);
+    Kit.pop(tl, "#hook-bubble", 0.5, { scale: 0.2, rotation: -12 });
+    Kit.hop(tl, "#hook-lina", 1.19, { height: 42 });
+    Kit.out(tl, "#hook-bubble", 1.8);
+
+    // 2.0 / 2.5 / 3.0 "Learn", "Mauritian Creole" and "Morisyen" land on the bells, and Lina hops with each one.
+    tl.fromTo("#hook-shade", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 1.9);
+    ["#hook-w1", "#hook-w2", "#hook-tag"].forEach((word, i) => {
+      Kit.pop(tl, word, 2 + i / 2, { scale: 0.4, y: 40, rotation: i === 1 ? 3 : -4 });
+      Kit.hop(tl, "#hook-lina", 2 + i / 2, { height: 42 });
+    });
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

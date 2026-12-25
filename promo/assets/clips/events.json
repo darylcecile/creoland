@@ -1,0 +1,546 @@
+{
+  "walk": {
+    "duration": 6.167,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowLeft down"
+      },
+      {
+        "t": 4.667,
+        "type": "key",
+        "label": "ArrowUp down"
+      },
+      {
+        "t": 5.167,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "dialog": {
+    "duration": 6,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 1788,
+        "y": 957,
+        "label": "Talk to Lina"
+      },
+      {
+        "t": 0.5,
+        "type": "dialog-open",
+        "x": 1788,
+        "y": 957,
+        "label": "Talk to Lina"
+      },
+      {
+        "t": 2,
+        "type": "tap",
+        "x": 1428,
+        "y": 975,
+        "label": "Bonzour!"
+      },
+      {
+        "t": 2,
+        "type": "correct",
+        "x": 1565,
+        "y": 664,
+        "label": "Bonzour!"
+      }
+    ]
+  },
+  "words": {
+    "duration": 7.5,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 1532,
+        "y": 660,
+        "label": "Words"
+      },
+      {
+        "t": 1.2,
+        "type": "tap",
+        "x": 554,
+        "y": 660,
+        "label": "kaye-la"
+      },
+      {
+        "t": 1.2,
+        "type": "tooltip",
+        "x": 554,
+        "y": 660,
+        "label": "kaye-la: the notebook; the notebooks"
+      },
+      {
+        "t": 3,
+        "type": "tap",
+        "x": 875,
+        "y": 830,
+        "label": "Reply field"
+      },
+      {
+        "t": 3.4,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "M"
+      },
+      {
+        "t": 3.567,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "e"
+      },
+      {
+        "t": 3.733,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "r"
+      },
+      {
+        "t": 3.9,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "s"
+      },
+      {
+        "t": 4.067,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "i"
+      },
+      {
+        "t": 4.6,
+        "type": "key",
+        "x": 875,
+        "y": 830,
+        "label": "Enter"
+      },
+      {
+        "t": 4.6,
+        "type": "correct",
+        "x": 1565,
+        "y": 592,
+        "label": "Mersi"
+      }
+    ]
+  },
+  "sega": {
+    "duration": 6,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "pad",
+        "x": 1289,
+        "y": 775,
+        "label": "Ting"
+      },
+      {
+        "t": 1,
+        "type": "pad",
+        "x": 631,
+        "y": 775,
+        "label": "Boom"
+      },
+      {
+        "t": 1.5,
+        "type": "pad",
+        "x": 960,
+        "y": 775,
+        "label": "Sha"
+      },
+      {
+        "t": 2,
+        "type": "pad",
+        "x": 631,
+        "y": 775,
+        "label": "Boom"
+      },
+      {
+        "t": 2.5,
+        "type": "pad",
+        "x": 1289,
+        "y": 775,
+        "label": "Ting"
+      },
+      {
+        "t": 3,
+        "type": "pad",
+        "x": 960,
+        "y": 775,
+        "label": "Sha"
+      },
+      {
+        "t": 3.5,
+        "type": "pad",
+        "x": 631,
+        "y": 775,
+        "label": "Boom"
+      },
+      {
+        "t": 4,
+        "type": "pad",
+        "x": 1289,
+        "y": 775,
+        "label": "Ting"
+      },
+      {
+        "t": 4.5,
+        "type": "pad",
+        "x": 631,
+        "y": 775,
+        "label": "Boom"
+      },
+      {
+        "t": 4.5,
+        "type": "correct",
+        "x": 960,
+        "y": 511,
+        "label": "Round complete!"
+      }
+    ]
+  },
+  "market": {
+    "duration": 3.5,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 631,
+        "y": 423,
+        "label": "zanana"
+      },
+      {
+        "t": 1,
+        "type": "tap",
+        "x": 631,
+        "y": 423,
+        "label": "zanana"
+      },
+      {
+        "t": 1.5,
+        "type": "tap",
+        "x": 960,
+        "y": 679,
+        "label": "banann"
+      },
+      {
+        "t": 2,
+        "type": "tap",
+        "x": 1247,
+        "y": 979,
+        "label": "Check basket"
+      },
+      {
+        "t": 2,
+        "type": "correct",
+        "x": 960,
+        "y": 513,
+        "label": "Round complete!"
+      }
+    ]
+  },
+  "kitchen": {
+    "duration": 4,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 631,
+        "y": 323,
+        "label": "dizef"
+      },
+      {
+        "t": 1,
+        "type": "tap",
+        "x": 1289,
+        "y": 323,
+        "label": "karot"
+      },
+      {
+        "t": 1.5,
+        "type": "tap",
+        "x": 960,
+        "y": 523,
+        "label": "pwason"
+      },
+      {
+        "t": 2,
+        "type": "tap",
+        "x": 631,
+        "y": 523,
+        "label": "diri"
+      },
+      {
+        "t": 2.5,
+        "type": "tap",
+        "x": 1196,
+        "y": 978,
+        "label": "Flip onto plate"
+      },
+      {
+        "t": 2.5,
+        "type": "correct",
+        "x": 960,
+        "y": 513,
+        "label": "Round complete!"
+      }
+    ]
+  },
+  "festival": {
+    "duration": 3.4,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 960,
+        "y": 857,
+        "label": "bottom centre"
+      },
+      {
+        "t": 0.5,
+        "type": "correct",
+        "x": 960,
+        "y": 857,
+        "label": "bottom centre"
+      },
+      {
+        "t": 1,
+        "type": "tap",
+        "x": 1289,
+        "y": 609,
+        "label": "top right"
+      },
+      {
+        "t": 1,
+        "type": "correct",
+        "x": 1289,
+        "y": 609,
+        "label": "top right"
+      },
+      {
+        "t": 1.5,
+        "type": "tap",
+        "x": 1289,
+        "y": 733,
+        "label": "middle right"
+      },
+      {
+        "t": 1.5,
+        "type": "correct",
+        "x": 960,
+        "y": 511,
+        "label": "Round complete!"
+      }
+    ]
+  },
+  "district-cove": {
+    "duration": 2.2,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowLeft down"
+      },
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowUp down"
+      },
+      {
+        "t": 2.2,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-cane": {
+    "duration": 2.567,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowDown down"
+      },
+      {
+        "t": 2.567,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-creek": {
+    "duration": 2.3,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowRight down"
+      },
+      {
+        "t": 2.3,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-ridge": {
+    "duration": 3,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowDown down"
+      },
+      {
+        "t": 3,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-heights": {
+    "duration": 2.567,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowDown down"
+      },
+      {
+        "t": 2.567,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-junction": {
+    "duration": 3,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowRight down"
+      },
+      {
+        "t": 3,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "district-harbour": {
+    "duration": 3,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0,
+        "type": "key",
+        "label": "ArrowRight down"
+      },
+      {
+        "t": 3,
+        "type": "key",
+        "label": "release"
+      }
+    ]
+  },
+  "map": {
+    "duration": 4.5,
+    "fps": 30,
+    "events": [
+      {
+        "t": 0.5,
+        "type": "tap",
+        "x": 1570,
+        "y": 96,
+        "label": "Map"
+      },
+      {
+        "t": 0.5,
+        "type": "panel-open",
+        "x": 1570,
+        "y": 96,
+        "label": "Map"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 706,
+        "y": 763,
+        "label": "1 Coconut Cove"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 853,
+        "y": 802,
+        "label": "2 Cane Crossroads"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 1058,
+        "y": 776,
+        "label": "3 Mangrove Creek"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 1126,
+        "y": 646,
+        "label": "4 Ebony Ridge"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 980,
+        "y": 542,
+        "label": "5 Tea Heights"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 843,
+        "y": 594,
+        "label": "6 Market Junction"
+      },
+      {
+        "t": 0.5,
+        "type": "pin",
+        "x": 755,
+        "y": 484,
+        "label": "7 Harbour City"
+      },
+      {
+        "t": 3.5,
+        "type": "tap",
+        "x": 755,
+        "y": 484,
+        "label": "Harbour City"
+      }
+    ]
+  }
+}

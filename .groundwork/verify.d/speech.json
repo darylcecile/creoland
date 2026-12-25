@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "speech": {
+      "command": "bun .groundwork/scripts/speech.ts",
+      "kind": "constraint",
+      "expect": "Check mixed-language segmentation and find authored phrases and Kreol words with hasSpeech. Check each register pair against a lesson ID and verify both forms and their words. Verify nonempty local MP3 files, model attribution and a license link.",
+      "paths": [".groundwork/scripts/speech.ts"],
+      "covers": ["speech-coverage"]
+    }
+  },
+  "behaviours": {
+    "speech-coverage": {
+      "description": "Provide phrase and word clips for canonical replies, Kreol choices, stimuli, NPC greetings, dialogue and activities.",
+      "entry": "hasSpeech(text)",
+      "paths": ["src/speech.ts", "src/speech-index.json", "src/language/variants.ts", "src/pronunciation/segments.ts", "src/game/content/**", "src/campaign/packs/**", "src/activities/speech.ts", "tools/speech/**", "public/speech/**"],
+      "guide": ".groundwork/guides/architecture.md#language-and-audio-handoff"
+    }
+  }
+}

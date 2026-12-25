@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    /* The game's numbered marker, with its pin above it. The pin's position is the marker's centre. */
+    .pin { position: absolute; width: 0; height: 0; }
+    .pin img { position: absolute; left: -48px; top: -140px; width: 96px; height: 96px; transform-origin: 50% 100%; }
+    .pin span { position: absolute; left: -45px; top: -45px; width: 90px; height: 90px; background: var(--paper); border: 6px solid var(--ink); border-radius: 12px; box-shadow: 0 8px 0 #1b2340a6; font: 400 84px/72px var(--pixel); color: var(--ink); text-align: center; }
+    .pin .burst { opacity: 0; }
+    #map-player { --s: 6px; left: -48px; top: -180px; background-image: url('assets/images/player.png'); }
+  </style>
+  <div id="root" data-composition-id="map" data-width="1920" data-height="1080">
+    <div id="map-pin1" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>1</span></div>
+    <div id="map-pin2" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>2</span></div>
+    <div id="map-pin3" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>3</span></div>
+    <div id="map-pin4" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>4</span></div>
+    <div id="map-pin5" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>5</span></div>
+    <div id="map-pin6" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>6</span></div>
+    <div id="map-pin7" class="pin"><i class="burst px"></i><img class="px" src="assets/images/pin.png" alt="" /><span>7</span></div>
+    <div id="map-cap" class="strip caption">
+      <div class="lift"><div class="panel row"><img class="px" src="assets/images/pin.png" alt="" />Unlock new places as you learn</div></div>
+    </div>
+    <div id="map-player" class="sprite px"></div>
+  </div>
+  <script>
+    // Local time: 0 is 23.75 in the film. The player hops across the island on eighth notes from 24.25,
+    // unlocks a marker with every landing and leaves a pin behind.
+    const tl = gsap.timeline({ paused: true });
+    Kit.caption(tl, "#map-cap", 0);
+
+    const step = 0.25;
+    const facing = { right: 9, left: 6 };
+    Kit.PINS.forEach(([x, y], i) => {
+      const land = step * (i + 2);
+      const pin = `#map-pin${i + 1}`;
+      gsap.set(pin, { x, y });
+      Kit.pop(tl, `${pin} span`, land, { scale: 0.2, rotation: 0, duration: 0.24 });
+      tl.set(`${pin} .burst`, { opacity: 1 }, land);
+      tl.set(`${pin} .burst`, { opacity: 0 }, land + 0.3);
+      Kit.burst(tl, `${pin} .burst`, land - 0.1);
+      tl.fromTo(`${pin} img`, { scale: 0, y: -40 }, { scale: 1, y: 0, duration: 0.2, ease: "back.out(3)" }, land + step * 0.6);
+
+      // The arc: x moves evenly, y rises and falls, and the player turns towards the next marker.
+      const [fromX, fromY] = Kit.PINS[i - 1] ?? [x, y - 420];
+      const peak = Math.min(fromY, y) - 40;
+      const air = step - 0.05;
+      tl.fromTo("#map-player", { x: fromX }, { x, duration: air, ease: "none", immediateRender: i === 0 }, land - air);
+      if (i > 0) tl.to("#map-player", { y: peak, duration: air / 2, ease: "power2.out" }, land - air);
+      tl.fromTo("#map-player", { y: i ? peak : fromY }, { y, duration: i ? air / 2 : air, ease: "power2.in", immediateRender: i === 0 }, i ? land - air / 2 : land - air);
+      tl.set("#map-player", { backgroundPositionX: `${i ? -96 * (x > fromX ? facing.right : facing.left) : 0}px` }, land - air);
+      Kit.land(tl, "#map-player", land);
+    });
+    Kit.show(tl, "#map-player", 0.3);
+    // The last hop knocks the caption off the top of the screen.
+    tl.to("#map-cap .lift", { y: -360, rotation: -8, duration: 0.2, ease: "power2.out" }, 1.82);
+    window.__timelines["map"] = tl;
+  </script>
+</template>

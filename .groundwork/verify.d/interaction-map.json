@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "interaction-map": {
+      "command": "bun .groundwork/scripts/interaction-map.ts",
+      "kind": "constraint",
+      "expect": "Resolve resident, topic, lesson and quest references, check speaker and route consistency and save the ordered interaction catalogue.",
+      "paths": [".groundwork/scripts/interaction-map.ts", "src/game/**", "src/campaign/**", "src/activities/**", "src/ui/**", "src/language/**", "src/study/**"],
+      "artifacts": ["interaction-map.json", "interaction-map.md"]
+    }
+  }
+}

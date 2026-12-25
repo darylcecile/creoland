@@ -1,0 +1,139 @@
+/* Shared look for every scene. Panels follow .frame in src/ui/game.css at 2×. */
+@font-face {
+  font-family: 'Jersey 10';
+  src: url('../../assets/fonts/jersey-10.woff2') format('woff2');
+  font-display: block;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../../assets/fonts/atkinson-hyperlegible-next.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: block;
+}
+
+:root {
+  --ink: #1b2340;
+  --paper: #fff6dc;
+  --teal: #0f5a5e;
+  --coral: #f0644f;
+  --gold: #f2b233;
+  --sea: #388e89;
+  --flag-red: #ea2839;
+  --flag-blue: #1a206d;
+  --flag-yellow: #ffd500;
+  --flag-green: #00a551;
+  --pixel: 'Jersey 10', monospace;
+  --reading: 'Atkinson Hyperlegible Next', sans-serif;
+  --corners: polygon(0 12px,6px 12px,6px 6px,12px 6px,12px 0,calc(100% - 12px) 0,calc(100% - 12px) 6px,calc(100% - 6px) 6px,calc(100% - 6px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 6px) calc(100% - 12px),calc(100% - 6px) calc(100% - 6px),calc(100% - 12px) calc(100% - 6px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 6px),6px calc(100% - 6px),6px calc(100% - 12px),0 calc(100% - 12px));
+  --inner: polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px));
+}
+
+.px { image-rendering: pixelated; }
+
+/* Cream paper panel with an ink outline. Wrap it in .lift for the chunky shadow. */
+.panel {
+  position: relative;
+  isolation: isolate;
+  clip-path: var(--corners);
+  background: var(--ink);
+  color: var(--ink);
+}
+.panel::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 6px 6px 10px;
+  background: var(--face, var(--paper));
+  box-shadow: inset 0 6px var(--shine, #fffef1), inset 0 -8px var(--shade, #d59550), inset 6px 0 #ffffff70, inset -6px 0 #73352030;
+  clip-path: var(--inner);
+}
+.lift { filter: drop-shadow(0 12px 0 #1b234080); }
+
+/* Big cream title text with an ink outline and a chunky drop. */
+.title {
+  font: 400 160px/1 var(--pixel);
+  color: var(--paper);
+  -webkit-text-stroke: 24px var(--ink);
+  paint-order: stroke fill;
+  filter: drop-shadow(0 14px 0 var(--ink));
+  white-space: nowrap;
+}
+
+/* One-line label with a pixel icon. Captions and chips share this row and its height. */
+.row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 136px;
+  padding: 0 44px 8px 32px;
+  font: 400 112px/1 var(--pixel);
+  white-space: nowrap;
+}
+.row img { width: 80px; height: 80px; }
+
+/* Full-width strip that centres one label at a fixed height. */
+.strip { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+.caption { top: 80px; }
+/* The "Correct!" sticker beside a reply. It is small enough to clear the lines above and below. */
+.reply { position: absolute; }
+.correct { transform-origin: 0 50%; --face: #6fdec9; --shade: #278f8c; --shine: #c3fff2; }
+.correct .row { gap: 16px; height: 96px; padding: 0 28px 6px 22px; font-size: 80px; }
+.correct img { width: 72px; height: 48px; }
+.chip { top: 846px; }
+.chip .row { width: 1000px; padding-right: 32px; }
+.count {
+  margin-left: auto;
+  padding: 0 20px 6px;
+  background: var(--teal);
+  color: var(--paper);
+  font-size: 80px;
+  line-height: 78px;
+  clip-path: var(--inner);
+}
+
+/* Speech bubble with a stepped pixel tail at its bottom left. */
+.bubble { position: absolute; }
+.bubble .panel { padding: 20px 48px 38px; text-align: center; }
+.bubble strong { display: block; font: 400 120px/0.86 var(--pixel); white-space: nowrap; }
+.bubble small { display: block; margin-top: 10px; font: 600 56px/1 var(--reading); color: var(--teal); }
+.tail {
+  position: absolute;
+  left: 60px;
+  bottom: -38px;
+  width: 48px;
+  height: 48px;
+  background: var(--ink);
+  clip-path: polygon(0 0,48px 0,48px 10px,40px 10px,40px 18px,32px 18px,32px 26px,24px 26px,24px 34px,16px 34px,16px 42px,8px 42px,8px 48px,0 48px);
+}
+.tail::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 0;
+  width: 34px;
+  height: 36px;
+  background: #d59550;
+  clip-path: polygon(0 0,34px 0,34px 4px,26px 4px,26px 12px,18px 12px,18px 20px,10px 20px,10px 28px,6px 28px,6px 36px,0 36px);
+}
+
+/* Tap burst: a 4-frame sprite centred on the tap. It scales with the shot's camera. */
+.burst {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  margin: -60px 0 0 -60px;
+  background: url('../../assets/images/burst.png') 0 0 / 480px 120px no-repeat;
+}
+
+/* Character sprite from a 192×24 row, drawn at 10× unless a scene sets --s. Frame 0 faces the camera. */
+.sprite {
+  --s: 10px;
+  position: absolute;
+  width: calc(16 * var(--s));
+  height: calc(24 * var(--s));
+  background-size: calc(192 * var(--s)) calc(24 * var(--s));
+  background-repeat: no-repeat;
+  transform-origin: 50% 100%;
+}
+.sticker { filter: drop-shadow(6px 0 0 var(--paper)) drop-shadow(-6px 0 0 var(--paper)) drop-shadow(0 6px 0 var(--paper)) drop-shadow(0 -6px 0 var(--paper)); }
+.shadow { position: absolute; height: 30px; background: #1b234059; clip-path: polygon(10px 0,calc(100% - 10px) 0,calc(100% - 10px) 10px,100% 10px,100% 20px,calc(100% - 10px) 20px,calc(100% - 10px) 100%,10px 100%,10px 20px,0 20px,0 10px,10px 10px); }
